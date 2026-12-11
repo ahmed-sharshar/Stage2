@@ -1,0 +1,5016 @@
+{
+ "schema": "blockmind_l2_tasks_v1",
+ "build_id": "086c77833a83310fa34a6d286c4c3d9c5f51bf12231d22f0f0143c9aac717bce",
+ "task_id": "l2tasks-7ef6ec0d063e0686ed0fba71560fe349f8f744752975cc50e3798e244874fc64",
+ "created_at": "2026-09-19T07:19:13.332Z",
+ "coordinator": "BLOCKMIND automated provisional preparation (not human approval)",
+ "layout": {
+  "schema": "blockmind_l2_layout_v1",
+  "build_id": "086c77833a83310fa34a6d286c4c3d9c5f51bf12231d22f0f0143c9aac717bce",
+  "layout_id": "l2-d3a88a73c5d4231854455fc31dffbc2893ad45b8ca89a0c793cff7061dd1ce1f",
+  "created_at": "2026-09-19T07:19:13.332Z",
+  "coordinator": "BLOCKMIND automated provisional preparation (not human approval)",
+  "conditions": {
+   "version": "blockmind_l2_counterfactual_conditions_v1",
+   "open": "Fully open the designated existing closure; other permanent obstructions remain unchanged.",
+   "sealed": "Close and tightly seal the designated existing closure, preserving its material/glazing and all other geometry; no air or rain through the sealed closure itself.",
+   "no_closure_policy": "If no existing closure or its counterfactual material is unknown, sealed-condition judgments are not determinable; do not invent a closure."
+  },
+  "episodes": [
+   {
+    "episode_id": "scene_002_1LXtFkjw3qL_O107",
+    "disposition": "include",
+    "exclusion_reason": "",
+    "markers": [
+     {
+      "id": "I1",
+      "side": "indoor",
+      "anchor_frame": "f03",
+      "x": 0.746875,
+      "y": 0.89453125,
+      "object_id": 248,
+      "mpcat40": 2,
+      "observations": [
+       {
+        "frame_id": "f02",
+        "x": 0.44926917515176995,
+        "y": 0.9320423537573495,
+        "source": "mesh_projection"
+       },
+       {
+        "frame_id": "f03",
+        "x": 0.746875,
+        "y": 0.8945312499999999,
+        "source": "mesh_projection"
+       },
+       {
+        "frame_id": "f09",
+        "x": 0.4298321618055351,
+        "y": 0.964213044627571,
+        "source": "mesh_projection"
+       },
+       {
+        "frame_id": "f10",
+        "x": 0.32233114921265893,
+        "y": 0.7583721059473569,
+        "source": "mesh_projection"
+       },
+       {
+        "frame_id": "f11",
+        "x": 0.5540866329695309,
+        "y": 0.7501607620273817,
+        "source": "mesh_projection"
+       },
+       {
+        "frame_id": "f12",
+        "x": 0.5710159643476747,
+        "y": 0.8192493977332174,
+        "source": "mesh_projection"
+       }
+      ]
+     },
+     {
+      "id": "I2",
+      "side": "indoor",
+      "anchor_frame": "f03",
+      "x": 0.365625,
+      "y": 0.21484375,
+      "object_id": 235,
+      "mpcat40": 1,
+      "observations": [
+       {
+        "frame_id": "f03",
+        "x": 0.36562500000000003,
+        "y": 0.21484375,
+        "source": "mesh_projection"
+       },
+       {
+        "frame_id": "f08",
+        "x": 0.20721678935552873,
+        "y": 0.255988522357954,
+        "source": "mesh_projection"
+       },
+       {
+        "frame_id": "f09",
+        "x": 0.4018585044967863,
+        "y": 0.29243202236705446,
+        "source": "mesh_projection"
+       },
+       {
+        "frame_id": "f10",
+        "x": 0.40486159720544085,
+        "y": 0.3374563498894927,
+        "source": "mesh_projection"
+       },
+       {
+        "frame_id": "f12",
+        "x": 0.7042600708379172,
+        "y": 0.31865847299376326,
+        "source": "mesh_projection"
+       }
+      ]
+     },
+     {
+      "id": "I3",
+      "side": "indoor",
+      "anchor_frame": "f05",
+      "x": 0.415625,
+      "y": 0.70703125,
+      "object_id": 110,
+      "mpcat40": 4,
+      "observations": [
+       {
+        "frame_id": "f01",
+        "x": 0.19598525577416828,
+        "y": 0.6182720916276976,
+        "source": "mesh_projection"
+       },
+       {
+        "frame_id": "f03",
+        "x": 0.9716704361095705,
+        "y": 0.6100676926297803,
+        "source": "mesh_projection"
+       },
+       {
+        "frame_id": "f05",
+        "x": 0.4156249999999999,
+        "y": 0.70703125,
+        "source": "mesh_projection"
+       },
+       {
+        "frame_id": "f11",
+        "x": 0.4005985326136819,
+        "y": 0.5715634651953897,
+        "source": "mesh_projection"
+       },
+       {
+        "frame_id": "f12",
+        "x": 0.4514537490684523,
+        "y": 0.6154738933639762,
+        "source": "mesh_projection"
+       }
+      ]
+     },
+     {
+      "id": "I4",
+      "side": "indoor",
+      "anchor_frame": "f04",
+      "x": 0.228125,
+      "y": 0.62890625,
+      "object_id": 234,
+      "mpcat40": 22,
+      "observations": [
+       {
+        "frame_id": "f02",
+        "x": 0.18862673393699594,
+        "y": 0.6336692547148133,
+        "source": "mesh_projection"
+       },
+       {
+        "frame_id": "f03",
+        "x": 0.4298945481096033,
+        "y": 0.5823017315823007,
+        "source": "mesh_projection"
+       },
+       {
+        "frame_id": "f04",
+        "x": 0.22812500000000005,
+        "y": 0.62890625,
+        "source": "mesh_projection"
+       },
+       {
+        "frame_id": "f08",
+        "x": 0.20774022091382277,
+        "y": 0.5648315544320208,
+        "source": "mesh_projection"
+       },
+       {
+        "frame_id": "f09",
+        "x": 0.42856232539319816,
+        "y": 0.5626569037112925,
+        "source": "mesh_projection"
+       },
+       {
+        "frame_id": "f10",
+        "x": 0.40760450543211935,
+        "y": 0.5261159102256097,
+        "source": "mesh_projection"
+       },
+       {
+        "frame_id": "f12",
+        "x": 0.7019150357305548,
+        "y": 0.5440884248363858,
+        "source": "mesh_projection"
+       }
+      ]
+     },
+     {
+      "id": "E1",
+      "side": "exterior",
+      "anchor_frame": "f10",
+      "x": 0.759375,
+      "y": 0.90234375,
+      "object_id": 95,
+      "mpcat40": 2,
+      "observations": [
+       {
+        "frame_id": "f05",
+        "x": 0.43024049495253613,
+        "y": 0.8794550671938064,
+        "source": "mesh_projection"
+       },
+       {
+        "frame_id": "f10",
+        "x": 0.7593750000000001,
+        "y": 0.9023437500000001,
+        "source": "mesh_projection"
+       }
+      ]
+     },
+     {
+      "id": "E2",
+      "side": "exterior",
+      "anchor_frame": "f07",
+      "x": 0.865625,
+      "y": 0.72265625,
+      "object_id": 93,
+      "mpcat40": 1,
+      "observations": [
+       {
+        "frame_id": "f07",
+        "x": 0.865625,
+        "y": 0.7226562499999999,
+        "source": "mesh_projection"
+       }
+      ]
+     },
+     {
+      "id": "E3",
+      "side": "exterior",
+      "anchor_frame": "f08",
+      "x": 0.703125,
+      "y": 0.62890625,
+      "object_id": 104,
+      "mpcat40": 4,
+      "observations": [
+       {
+        "frame_id": "f08",
+        "x": 0.7031249999999997,
+        "y": 0.6289062500000001,
+        "source": "mesh_projection"
+       },
+       {
+        "frame_id": "f10",
+        "x": 0.6287252399011518,
+        "y": 0.5431846884319249,
+        "source": "mesh_projection"
+       },
+       {
+        "frame_id": "f11",
+        "x": 0.7733324300817068,
+        "y": 0.5497612291478109,
+        "source": "mesh_projection"
+       },
+       {
+        "frame_id": "f12",
+        "x": 0.9673574332366845,
+        "y": 0.5822472170195819,
+        "source": "mesh_projection"
+       }
+      ]
+     },
+     {
+      "id": "E4",
+      "side": "exterior",
+      "anchor_frame": "f11",
+      "x": 0.640625,
+      "y": 0.41796875,
+      "object_id": 105,
+      "mpcat40": 24,
+      "observations": [
+       {
+        "frame_id": "f10",
+        "x": 0.9257775013419177,
+        "y": 0.44503164771614045,
+        "source": "mesh_projection"
+       },
+       {
+        "frame_id": "f11",
+        "x": 0.6406249999999998,
+        "y": 0.4179687499999999,
+        "source": "mesh_projection"
+       }
+      ]
+     }
+    ],
+    "directions": [
+     {
+      "id": "d1",
+      "text": "From directly above the exterior side of the marked boundary opening in image 12, vertically downward. Imagine overhead sunlight or vertically falling rain. Keep the real roof, walls and covers in place. The arrow marks the opening reference, not a ray. This is a hypothetical scenario, not observed weather.",
+      "reference_frame": "f12",
+      "x": 0.384375,
+      "y": 0.91796875
+     },
+     {
+      "id": "d2",
+      "text": "From the exterior side horizontally toward the marked boundary opening in image 12 and into the indoor room (opposite to the walk across the threshold). Imagine sunlight or wind-driven rain arriving sideways along that exterior-to-interior direction. Keep all other walls and covers in place. The arrow marks the opening reference, not a ray. This is a hypothetical scenario, not observed weather.",
+      "reference_frame": "f12",
+      "x": 0.384375,
+      "y": 0.91796875
+     }
+    ],
+    "boundary_boxes": [
+     {
+      "frame_id": "f01",
+      "x0": 0.25625,
+      "y0": 0.2421875,
+      "x1": 0.51875,
+      "y1": 0.8203125
+     },
+     {
+      "frame_id": "f05",
+      "x0": 0.4875,
+      "y0": 0,
+      "x1": 1,
+      "y1": 1
+     }
+    ],
+    "setup_notes": "Collection inputs prepared from frozen RGB/masks/geometry. Directions are proposed hypothetical scenarios, not observed weather or approved research settings. Human scene/target validation and protocol approval remain pending.",
+    "setup_reviewed": false
+   },
+   {
+    "episode_id": "scene_053_vyrNrziPKCB_O87",
+    "disposition": "include",
+    "exclusion_reason": "",
+    "markers": [
+     {
+      "id": "I1",
+      "side": "indoor",
+      "anchor_frame": "f06",
+      "x": 0.328125,
+      "y": 0.87890625,
+      "object_id": 50,
+      "mpcat40": 2,
+      "observations": [
+       {
+        "frame_id": "f06",
+        "x": 0.328125,
+        "y": 0.87890625,
+        "source": "mesh_projection"
+       },
+       {
+        "frame_id": "f07",
+        "x": 0.2641027152720938,
+        "y": 0.8359499230212016,
+        "source": "mesh_projection"
+       },
+       {
+        "frame_id": "f08",
+        "x": 0.30874393126470606,
+        "y": 0.7222589133541668,
+        "source": "mesh_projection"
+       }
+      ]
+     },
+     {
+      "id": "I2",
+      "side": "indoor",
+      "anchor_frame": "f05",
+      "x": 0.146875,
+      "y": 0.83203125,
+      "object_id": 46,
+      "mpcat40": 1,
+      "observations": [
+       {
+        "frame_id": "f04",
+        "x": 0.5931533284379312,
+        "y": 0.6036861955340674,
+        "source": "mesh_projection"
+       },
+       {
+        "frame_id": "f05",
+        "x": 0.14687499999999942,
+        "y": 0.8320312500000001,
+        "source": "mesh_projection"
+       }
+      ]
+     },
+     {
+      "id": "I3",
+      "side": "indoor",
+      "anchor_frame": "f06",
+      "x": 0.865625,
+      "y": 0.14453125,
+      "object_id": 27,
+      "mpcat40": 17,
+      "observations": [
+       {
+        "frame_id": "f06",
+        "x": 0.8656249999999996,
+        "y": 0.1445312499999999,
+        "source": "mesh_projection"
+       },
+       {
+        "frame_id": "f07",
+        "x": 0.5687909055825859,
+        "y": 0.24740329899888036,
+        "source": "mesh_projection"
+       }
+      ]
+     },
+     {
+      "id": "I4",
+      "side": "indoor",
+      "anchor_frame": "f05",
+      "x": 0.396875,
+      "y": 0.66796875,
+      "object_id": 40,
+      "mpcat40": 9,
+      "observations": [
+       {
+        "frame_id": "f04",
+        "x": 0.7307750786191327,
+        "y": 0.5425831935018133,
+        "source": "mesh_projection"
+       },
+       {
+        "frame_id": "f05",
+        "x": 0.39687499999999953,
+        "y": 0.66796875,
+        "source": "mesh_projection"
+       },
+       {
+        "frame_id": "f09",
+        "x": 0.6322378639486632,
+        "y": 0.5454690241030384,
+        "source": "mesh_projection"
+       }
+      ]
+     },
+     {
+      "id": "E1",
+      "side": "exterior",
+      "anchor_frame": "f10",
+      "x": 0.509375,
+      "y": 0.64453125,
+      "object_id": 85,
+      "mpcat40": 2,
+      "observations": [
+       {
+        "frame_id": "f10",
+        "x": 0.5093749999999996,
+        "y": 0.6445312500000004,
+        "source": "mesh_projection"
+       }
+      ]
+     },
+     {
+      "id": "E2",
+      "side": "exterior",
+      "anchor_frame": "f12",
+      "x": 0.371875,
+      "y": 0.58984375,
+      "object_id": 86,
+      "mpcat40": 1,
+      "observations": [
+       {
+        "frame_id": "f12",
+        "x": 0.3718750000000001,
+        "y": 0.58984375,
+        "source": "mesh_projection"
+       }
+      ]
+     },
+     {
+      "id": "E3",
+      "side": "exterior",
+      "anchor_frame": "f09",
+      "x": 0.459375,
+      "y": 0.07421875,
+      "object_id": 41,
+      "mpcat40": 17,
+      "observations": [
+       {
+        "frame_id": "f09",
+        "x": 0.4593749999999998,
+        "y": 0.07421874999999978,
+        "source": "mesh_projection"
+       }
+      ]
+     },
+     {
+      "id": "E4",
+      "side": "exterior",
+      "anchor_frame": "f09",
+      "x": 0.471875,
+      "y": 0.48828125,
+      "object_id": 89,
+      "mpcat40": 4,
+      "observations": [
+       {
+        "frame_id": "f08",
+        "x": 0.06443610950334647,
+        "y": 0.4639060799706537,
+        "source": "mesh_projection"
+       },
+       {
+        "frame_id": "f09",
+        "x": 0.47187500000000016,
+        "y": 0.4882812499999999,
+        "source": "mesh_projection"
+       }
+      ]
+     }
+    ],
+    "directions": [
+     {
+      "id": "d1",
+      "text": "From directly above the exterior side of the marked boundary opening in image 8, vertically downward. Imagine overhead sunlight or vertically falling rain. Keep the real roof, walls and covers in place. The arrow marks the opening reference, not a ray. This is a hypothetical scenario, not observed weather.",
+      "reference_frame": "f08",
+      "x": 0.890625,
+      "y": 0.73046875
+     },
+     {
+      "id": "d2",
+      "text": "From the exterior side horizontally toward the marked boundary opening in image 8 and into the indoor room (opposite to the walk across the threshold). Imagine sunlight or wind-driven rain arriving sideways along that exterior-to-interior direction. Keep all other walls and covers in place. The arrow marks the opening reference, not a ray. This is a hypothetical scenario, not observed weather.",
+      "reference_frame": "f08",
+      "x": 0.890625,
+      "y": 0.73046875
+     }
+    ],
+    "boundary_boxes": [
+     {
+      "frame_id": "f01",
+      "x0": 0,
+      "y0": 0,
+      "x1": 0.04375,
+      "y1": 1
+     },
+     {
+      "frame_id": "f03",
+      "x0": 0,
+      "y0": 0.1875,
+      "x1": 0.09375,
+      "y1": 1
+     }
+    ],
+    "setup_notes": "Collection inputs prepared from frozen RGB/masks/geometry. Directions are proposed hypothetical scenarios, not observed weather or approved research settings. Human scene/target validation and protocol approval remain pending.",
+    "setup_reviewed": false
+   },
+   {
+    "episode_id": "scene_003_1LXtFkjw3qL_O265",
+    "disposition": "include",
+    "exclusion_reason": "",
+    "markers": [
+     {
+      "id": "I1",
+      "side": "indoor",
+      "anchor_frame": "f05",
+      "x": 0.334375,
+      "y": 0.60546875,
+      "object_id": 258,
+      "mpcat40": 1,
+      "observations": [
+       {
+        "frame_id": "f04",
+        "x": 0.7922463686576334,
+        "y": 0.5692503778842535,
+        "source": "mesh_projection"
+       },
+       {
+        "frame_id": "f05",
+        "x": 0.33437500000000003,
+        "y": 0.60546875,
+        "source": "mesh_projection"
+       },
+       {
+        "frame_id": "f06",
+        "x": 0.8162679042058333,
+        "y": 0.6380195537711402,
+        "source": "mesh_projection"
+       }
+      ]
+     },
+     {
+      "id": "I2",
+      "side": "indoor",
+      "anchor_frame": "f04",
+      "x": 0.515625,
+      "y": 0.06640625,
+      "object_id": 185,
+      "mpcat40": 17,
+      "observations": [
+       {
+        "frame_id": "f04",
+        "x": 0.5156250000000002,
+        "y": 0.06640625,
+        "source": "mesh_projection"
+       }
+      ]
+     },
+     {
+      "id": "I3",
+      "side": "indoor",
+      "anchor_frame": "f02",
+      "x": 0.665625,
+      "y": 0.64453125,
+      "object_id": 266,
+      "mpcat40": 4,
+      "observations": [
+       {
+        "frame_id": "f02",
+        "x": 0.6656250000000001,
+        "y": 0.64453125,
+        "source": "mesh_projection"
+       },
+       {
+        "frame_id": "f03",
+        "x": 0.5369762853197662,
+        "y": 0.5639592559196753,
+        "source": "mesh_projection"
+       }
+      ]
+     },
+     {
+      "id": "I4",
+      "side": "indoor",
+      "anchor_frame": "f04",
+      "x": 0.346875,
+      "y": 0.86328125,
+      "object_id": 257,
+      "mpcat40": 16,
+      "observations": [
+       {
+        "frame_id": "f03",
+        "x": 0.7658565662017788,
+        "y": 0.9606313465792526,
+        "source": "mesh_projection"
+       },
+       {
+        "frame_id": "f04",
+        "x": 0.3468750000000001,
+        "y": 0.86328125,
+        "source": "mesh_projection"
+       }
+      ]
+     },
+     {
+      "id": "E1",
+      "side": "exterior",
+      "anchor_frame": "f11",
+      "x": 0.078125,
+      "y": 0.91015625,
+      "object_id": 503,
+      "mpcat40": 2,
+      "observations": [
+       {
+        "frame_id": "f11",
+        "x": 0.078125,
+        "y": 0.91015625,
+        "source": "mesh_projection"
+       }
+      ]
+     },
+     {
+      "id": "E2",
+      "side": "exterior",
+      "anchor_frame": "f10",
+      "x": 0.821875,
+      "y": 0.83203125,
+      "object_id": 501,
+      "mpcat40": 1,
+      "observations": [
+       {
+        "frame_id": "f09",
+        "x": 0.7834317331868512,
+        "y": 0.6617791684411348,
+        "source": "mesh_projection"
+       },
+       {
+        "frame_id": "f10",
+        "x": 0.821875,
+        "y": 0.83203125,
+        "source": "mesh_projection"
+       }
+      ]
+     },
+     {
+      "id": "E3",
+      "side": "exterior",
+      "anchor_frame": "f12",
+      "x": 0.278125,
+      "y": 0.10546875,
+      "object_id": 496,
+      "mpcat40": 17,
+      "observations": [
+       {
+        "frame_id": "f12",
+        "x": 0.27812500000000007,
+        "y": 0.10546875000000011,
+        "source": "mesh_projection"
+       }
+      ]
+     },
+     {
+      "id": "E4",
+      "side": "exterior",
+      "anchor_frame": "f11",
+      "x": 0.640625,
+      "y": 0.44921875,
+      "object_id": 499,
+      "mpcat40": 4,
+      "observations": [
+       {
+        "frame_id": "f09",
+        "x": 0.5861709873718318,
+        "y": 0.436731487074252,
+        "source": "mesh_projection"
+       },
+       {
+        "frame_id": "f10",
+        "x": 0.37948300791999723,
+        "y": 0.45013794757937586,
+        "source": "mesh_projection"
+       },
+       {
+        "frame_id": "f11",
+        "x": 0.6406250000000002,
+        "y": 0.4492187500000001,
+        "source": "mesh_projection"
+       }
+      ]
+     }
+    ],
+    "directions": [
+     {
+      "id": "d1",
+      "text": "From directly above the exterior side of the marked boundary opening in image 5, vertically downward. Imagine overhead sunlight or vertically falling rain. Keep the real roof, walls and covers in place. The arrow marks the opening reference, not a ray. This is a hypothetical scenario, not observed weather.",
+      "reference_frame": "f05",
+      "x": 0.815625,
+      "y": 0.52734375
+     },
+     {
+      "id": "d2",
+      "text": "From the exterior side horizontally toward the marked boundary opening in image 5 and into the indoor room (opposite to the walk across the threshold). Imagine sunlight or wind-driven rain arriving sideways along that exterior-to-interior direction. Keep all other walls and covers in place. The arrow marks the opening reference, not a ray. This is a hypothetical scenario, not observed weather.",
+      "reference_frame": "f05",
+      "x": 0.815625,
+      "y": 0.52734375
+     }
+    ],
+    "boundary_boxes": [
+     {
+      "frame_id": "f04",
+      "x0": 0.925,
+      "y0": 0.0078125,
+      "x1": 1,
+      "y1": 0.90625
+     },
+     {
+      "frame_id": "f05",
+      "x0": 0.6375,
+      "y0": 0,
+      "x1": 0.99375,
+      "y1": 1
+     }
+    ],
+    "setup_notes": "Collection inputs prepared from frozen RGB/masks/geometry. Directions are proposed hypothetical scenarios, not observed weather or approved research settings. Human scene/target validation and protocol approval remain pending.",
+    "setup_reviewed": false
+   },
+   {
+    "episode_id": "scene_019_HxpKQynjfin_O103",
+    "disposition": "include",
+    "exclusion_reason": "",
+    "markers": [
+     {
+      "id": "I1",
+      "side": "indoor",
+      "anchor_frame": "f01",
+      "x": 0.178125,
+      "y": 0.94140625,
+      "object_id": 115,
+      "mpcat40": 2,
+      "observations": [
+       {
+        "frame_id": "f01",
+        "x": 0.17812500000000003,
+        "y": 0.94140625,
+        "source": "mesh_projection"
+       }
+      ]
+     },
+     {
+      "id": "I2",
+      "side": "indoor",
+      "anchor_frame": "f06",
+      "x": 0.240625,
+      "y": 0.20703125,
+      "object_id": 105,
+      "mpcat40": 1,
+      "observations": [
+       {
+        "frame_id": "f01",
+        "x": 0.8051942846063236,
+        "y": 0.3313688554645794,
+        "source": "mesh_projection"
+       },
+       {
+        "frame_id": "f02",
+        "x": 0.9526716323930957,
+        "y": 0.2593636330798661,
+        "source": "mesh_projection"
+       },
+       {
+        "frame_id": "f03",
+        "x": 0.74371398365478,
+        "y": 0.3408518913359335,
+        "source": "mesh_projection"
+       },
+       {
+        "frame_id": "f04",
+        "x": 0.980649598436569,
+        "y": 0.1994811869465669,
+        "source": "mesh_projection"
+       },
+       {
+        "frame_id": "f05",
+        "x": 0.5121617235993832,
+        "y": 0.34006146128848336,
+        "source": "mesh_projection"
+       },
+       {
+        "frame_id": "f06",
+        "x": 0.2406250000000001,
+        "y": 0.2070312499999999,
+        "source": "mesh_projection"
+       }
+      ]
+     },
+     {
+      "id": "I3",
+      "side": "indoor",
+      "anchor_frame": "f01",
+      "x": 0.709375,
+      "y": 0.12890625,
+      "object_id": 102,
+      "mpcat40": 17,
+      "observations": [
+       {
+        "frame_id": "f01",
+        "x": 0.709375,
+        "y": 0.1289062500000001,
+        "source": "mesh_projection"
+       },
+       {
+        "frame_id": "f03",
+        "x": 0.7947122989597174,
+        "y": 0.10591828647474011,
+        "source": "mesh_projection"
+       },
+       {
+        "frame_id": "f05",
+        "x": 0.5793701700861152,
+        "y": 0.11225654196946666,
+        "source": "mesh_projection"
+       },
+       {
+        "frame_id": "f07",
+        "x": 0.7201608933570176,
+        "y": 0.004637939849471362,
+        "source": "mesh_projection"
+       }
+      ]
+     },
+     {
+      "id": "I4",
+      "side": "indoor",
+      "anchor_frame": "f02",
+      "x": 0.021875,
+      "y": 0.38671875,
+      "object_id": 99,
+      "mpcat40": 4,
+      "observations": [
+       {
+        "frame_id": "f01",
+        "x": 0.2936745340046764,
+        "y": 0.4422849492866445,
+        "source": "mesh_projection"
+       },
+       {
+        "frame_id": "f02",
+        "x": 0.02187499999999982,
+        "y": 0.38671875,
+        "source": "mesh_projection"
+       }
+      ]
+     },
+     {
+      "id": "E1",
+      "side": "exterior",
+      "anchor_frame": "f11",
+      "x": 0.165625,
+      "y": 0.92578125,
+      "object_id": 84,
+      "mpcat40": 2,
+      "observations": [
+       {
+        "frame_id": "f11",
+        "x": 0.16562500000000005,
+        "y": 0.92578125,
+        "source": "mesh_projection"
+       }
+      ]
+     },
+     {
+      "id": "E2",
+      "side": "exterior",
+      "anchor_frame": "f08",
+      "x": 0.215625,
+      "y": 0.30078125,
+      "object_id": 91,
+      "mpcat40": 1,
+      "observations": [
+       {
+        "frame_id": "f03",
+        "x": 0.36000062530423466,
+        "y": 0.38859689939180064,
+        "source": "mesh_projection"
+       },
+       {
+        "frame_id": "f04",
+        "x": 0.3742743550726604,
+        "y": 0.3390967057335684,
+        "source": "mesh_projection"
+       },
+       {
+        "frame_id": "f08",
+        "x": 0.21562500000000012,
+        "y": 0.30078125,
+        "source": "mesh_projection"
+       },
+       {
+        "frame_id": "f09",
+        "x": 0.1027247902016331,
+        "y": 0.3379520875607258,
+        "source": "mesh_projection"
+       },
+       {
+        "frame_id": "f10",
+        "x": 0.11249321218132571,
+        "y": 0.39646495128178283,
+        "source": "mesh_projection"
+       },
+       {
+        "frame_id": "f11",
+        "x": 0.5111984463350441,
+        "y": 0.40951767726681576,
+        "source": "mesh_projection"
+       },
+       {
+        "frame_id": "f12",
+        "x": 0.5769524439619282,
+        "y": 0.36868728262208295,
+        "source": "mesh_projection"
+       }
+      ]
+     },
+     {
+      "id": "E3",
+      "side": "exterior",
+      "anchor_frame": "f11",
+      "x": 0.671875,
+      "y": 0.08984375,
+      "object_id": 85,
+      "mpcat40": 17,
+      "observations": [
+       {
+        "frame_id": "f10",
+        "x": 0.2039214847246742,
+        "y": 0.03555498792091438,
+        "source": "mesh_projection"
+       },
+       {
+        "frame_id": "f11",
+        "x": 0.6718750000000001,
+        "y": 0.08984374999999989,
+        "source": "mesh_projection"
+       }
+      ]
+     },
+     {
+      "id": "E4",
+      "side": "exterior",
+      "anchor_frame": "f10",
+      "x": 0.803125,
+      "y": 0.34765625,
+      "object_id": 88,
+      "mpcat40": 4,
+      "observations": [
+       {
+        "frame_id": "f10",
+        "x": 0.8031249999999999,
+        "y": 0.34765625,
+        "source": "mesh_projection"
+       }
+      ]
+     }
+    ],
+    "directions": [
+     {
+      "id": "d1",
+      "text": "From directly above the exterior side of the marked boundary opening in image 7, vertically downward. Imagine overhead sunlight or vertically falling rain. Keep the real roof, walls and covers in place. The arrow marks the opening reference, not a ray. This is a hypothetical scenario, not observed weather.",
+      "reference_frame": "f07",
+      "x": 0.909375,
+      "y": 0.87109375
+     },
+     {
+      "id": "d2",
+      "text": "From the exterior side horizontally toward the marked boundary opening in image 7 and into the indoor room (opposite to the walk across the threshold). Imagine sunlight or wind-driven rain arriving sideways along that exterior-to-interior direction. Keep all other walls and covers in place. The arrow marks the opening reference, not a ray. This is a hypothetical scenario, not observed weather.",
+      "reference_frame": "f07",
+      "x": 0.909375,
+      "y": 0.87109375
+     }
+    ],
+    "boundary_boxes": [
+     {
+      "frame_id": "f01",
+      "x0": 0.28125,
+      "y0": 0.2578125,
+      "x1": 0.61875,
+      "y1": 0.7421875
+     },
+     {
+      "frame_id": "f02",
+      "x0": 0,
+      "y0": 0.0390625,
+      "x1": 0.6125,
+      "y1": 1
+     }
+    ],
+    "setup_notes": "Collection inputs prepared from frozen RGB/masks/geometry. Directions are proposed hypothetical scenarios, not observed weather or approved research settings. Human scene/target validation and protocol approval remain pending.",
+    "setup_reviewed": false
+   },
+   {
+    "episode_id": "scene_037_p5wJjkQkbXX_O570",
+    "disposition": "include",
+    "exclusion_reason": "",
+    "markers": [
+     {
+      "id": "I1",
+      "side": "indoor",
+      "anchor_frame": "f05",
+      "x": 0.728125,
+      "y": 0.44140625,
+      "object_id": 593,
+      "mpcat40": 1,
+      "observations": [
+       {
+        "frame_id": "f05",
+        "x": 0.728125,
+        "y": 0.44140625,
+        "source": "mesh_projection"
+       },
+       {
+        "frame_id": "f06",
+        "x": 0.7092241559631962,
+        "y": 0.4709191234566189,
+        "source": "mesh_projection"
+       },
+       {
+        "frame_id": "f07",
+        "x": 0.5607776386384,
+        "y": 0.4591791177511563,
+        "source": "mesh_projection"
+       },
+       {
+        "frame_id": "f08",
+        "x": 0.7500107934478155,
+        "y": 0.47916138969656785,
+        "source": "mesh_projection"
+       },
+       {
+        "frame_id": "f09",
+        "x": 0.9116936715569558,
+        "y": 0.47872278287512904,
+        "source": "mesh_projection"
+       }
+      ]
+     },
+     {
+      "id": "I2",
+      "side": "indoor",
+      "anchor_frame": "f03",
+      "x": 0.453125,
+      "y": 0.44140625,
+      "object_id": 592,
+      "mpcat40": 17,
+      "observations": [
+       {
+        "frame_id": "f03",
+        "x": 0.4531249999999999,
+        "y": 0.44140625000000044,
+        "source": "mesh_projection"
+       },
+       {
+        "frame_id": "f04",
+        "x": 0.521915617980285,
+        "y": 0.3659148833116408,
+        "source": "mesh_projection"
+       },
+       {
+        "frame_id": "f06",
+        "x": 0.6051508111753554,
+        "y": 0.10977271348844386,
+        "source": "mesh_projection"
+       },
+       {
+        "frame_id": "f07",
+        "x": 0.4415643121244853,
+        "y": 0.22788085907738043,
+        "source": "mesh_projection"
+       },
+       {
+        "frame_id": "f08",
+        "x": 0.5637425962388096,
+        "y": 0.3011383624903873,
+        "source": "mesh_projection"
+       },
+       {
+        "frame_id": "f09",
+        "x": 0.7741289192126228,
+        "y": 0.3403781661172953,
+        "source": "mesh_projection"
+       }
+      ]
+     },
+     {
+      "id": "I3",
+      "side": "indoor",
+      "anchor_frame": "f05",
+      "x": 0.065625,
+      "y": 0.29296875,
+      "object_id": 599,
+      "mpcat40": 9,
+      "observations": [
+       {
+        "frame_id": "f05",
+        "x": 0.06562499999999964,
+        "y": 0.2929687499999999,
+        "source": "mesh_projection"
+       },
+       {
+        "frame_id": "f07",
+        "x": 0.28209650500947225,
+        "y": 0.39435909340927755,
+        "source": "mesh_projection"
+       },
+       {
+        "frame_id": "f08",
+        "x": 0.5194544605095486,
+        "y": 0.4367573490470058,
+        "source": "mesh_projection"
+       },
+       {
+        "frame_id": "f09",
+        "x": 0.7007546809018697,
+        "y": 0.4459727114391736,
+        "source": "mesh_projection"
+       }
+      ]
+     },
+     {
+      "id": "I4",
+      "side": "indoor",
+      "anchor_frame": "f02",
+      "x": 0.821875,
+      "y": 0.58984375,
+      "object_id": 600,
+      "mpcat40": 27,
+      "observations": [
+       {
+        "frame_id": "f02",
+        "x": 0.8218750000000004,
+        "y": 0.58984375,
+        "source": "mesh_projection"
+       },
+       {
+        "frame_id": "f06",
+        "x": 0.31305636447995927,
+        "y": 0.5717096577095383,
+        "source": "mesh_projection"
+       },
+       {
+        "frame_id": "f07",
+        "x": 0.250398515505715,
+        "y": 0.512623334020279,
+        "source": "mesh_projection"
+       },
+       {
+        "frame_id": "f08",
+        "x": 0.43000895519443894,
+        "y": 0.529068730432793,
+        "source": "mesh_projection"
+       },
+       {
+        "frame_id": "f09",
+        "x": 0.6603154523122737,
+        "y": 0.524378280488043,
+        "source": "mesh_projection"
+       }
+      ]
+     },
+     {
+      "id": "E1",
+      "side": "exterior",
+      "anchor_frame": "f11",
+      "x": 0.828125,
+      "y": 0.75390625,
+      "object_id": 569,
+      "mpcat40": 1,
+      "observations": [
+       {
+        "frame_id": "f09",
+        "x": 0.3177244149502184,
+        "y": 0.707724485103228,
+        "source": "mesh_projection"
+       },
+       {
+        "frame_id": "f11",
+        "x": 0.8281249999999998,
+        "y": 0.75390625,
+        "source": "mesh_projection"
+       }
+      ]
+     },
+     {
+      "id": "E2",
+      "side": "exterior",
+      "anchor_frame": "f10",
+      "x": 0.634375,
+      "y": 0.45703125,
+      "object_id": 571,
+      "mpcat40": 17,
+      "observations": [
+       {
+        "frame_id": "f10",
+        "x": 0.6343749999999998,
+        "y": 0.45703125000000044,
+        "source": "mesh_projection"
+       }
+      ]
+     },
+     {
+      "id": "E3",
+      "side": "exterior",
+      "anchor_frame": "f12",
+      "x": 0.378125,
+      "y": 0.92578125,
+      "object_id": 577,
+      "mpcat40": 9,
+      "observations": [
+       {
+        "frame_id": "f01",
+        "x": 0.3682148097725631,
+        "y": 0.6065117042351259,
+        "source": "mesh_projection"
+       },
+       {
+        "frame_id": "f02",
+        "x": 0.13260353581501788,
+        "y": 0.5756457537785153,
+        "source": "mesh_projection"
+       },
+       {
+        "frame_id": "f12",
+        "x": 0.37812500000000016,
+        "y": 0.9257812500000002,
+        "source": "mesh_projection"
+       }
+      ]
+     },
+     {
+      "id": "E4",
+      "side": "exterior",
+      "anchor_frame": "f12",
+      "x": 0.934375,
+      "y": 0.30859375,
+      "object_id": 576,
+      "mpcat40": 9,
+      "observations": [
+       {
+        "frame_id": "f11",
+        "x": 0.4850803139246927,
+        "y": 0.3232063250483438,
+        "source": "mesh_projection"
+       },
+       {
+        "frame_id": "f12",
+        "x": 0.934375,
+        "y": 0.3085937499999999,
+        "source": "mesh_projection"
+       }
+      ]
+     }
+    ],
+    "directions": [
+     {
+      "id": "d1",
+      "text": "From directly above the exterior side of the marked boundary opening in image 11, vertically downward. Imagine overhead sunlight or vertically falling rain. Keep the real roof, walls and covers in place. The arrow marks the opening reference, not a ray. This is a hypothetical scenario, not observed weather.",
+      "reference_frame": "f11",
+      "x": 0.715625,
+      "y": 0.54296875
+     },
+     {
+      "id": "d2",
+      "text": "From the exterior side horizontally toward the marked boundary opening in image 11 and into the indoor room (opposite to the walk across the threshold). Imagine sunlight or wind-driven rain arriving sideways along that exterior-to-interior direction. Keep all other walls and covers in place. The arrow marks the opening reference, not a ray. This is a hypothetical scenario, not observed weather.",
+      "reference_frame": "f11",
+      "x": 0.715625,
+      "y": 0.54296875
+     }
+    ],
+    "boundary_boxes": [
+     {
+      "frame_id": "f01",
+      "x0": 0.4875,
+      "y0": 0.2265625,
+      "x1": 0.5375,
+      "y1": 1
+     },
+     {
+      "frame_id": "f02",
+      "x0": 0.25625,
+      "y0": 0.34375,
+      "x1": 0.3125,
+      "y1": 0.7890625
+     }
+    ],
+    "setup_notes": "Collection inputs prepared from frozen RGB/masks/geometry. Directions are proposed hypothetical scenarios, not observed weather or approved research settings. Human scene/target validation and protocol approval remain pending.",
+    "setup_reviewed": false
+   },
+   {
+    "episode_id": "scene_023_SN83YJsR3w2_O1134",
+    "disposition": "include",
+    "exclusion_reason": "",
+    "markers": [
+     {
+      "id": "I1",
+      "side": "indoor",
+      "anchor_frame": "f04",
+      "x": 0.121875,
+      "y": 0.62890625,
+      "object_id": 1135,
+      "mpcat40": 1,
+      "observations": [
+       {
+        "frame_id": "f02",
+        "x": 0.04765947641499455,
+        "y": 0.5468403908392069,
+        "source": "mesh_projection"
+       },
+       {
+        "frame_id": "f03",
+        "x": 0.5032439431714878,
+        "y": 0.5875025868114195,
+        "source": "mesh_projection"
+       },
+       {
+        "frame_id": "f04",
+        "x": 0.1218750000000001,
+        "y": 0.62890625,
+        "source": "mesh_projection"
+       }
+      ]
+     },
+     {
+      "id": "I2",
+      "side": "indoor",
+      "anchor_frame": "f03",
+      "x": 0.696875,
+      "y": 0.17578125,
+      "object_id": 1124,
+      "mpcat40": 9,
+      "observations": [
+       {
+        "frame_id": "f02",
+        "x": 0.1856348891751068,
+        "y": 0.28364378906716536,
+        "source": "mesh_projection"
+       },
+       {
+        "frame_id": "f03",
+        "x": 0.6968749999999999,
+        "y": 0.17578125,
+        "source": "mesh_projection"
+       }
+      ]
+     },
+     {
+      "id": "I3",
+      "side": "indoor",
+      "anchor_frame": "f01",
+      "x": 0.809375,
+      "y": 0.19921875,
+      "object_id": 1140,
+      "mpcat40": 4,
+      "observations": [
+       {
+        "frame_id": "f01",
+        "x": 0.8093749999999996,
+        "y": 0.19921875,
+        "source": "mesh_projection"
+       }
+      ]
+     },
+     {
+      "id": "I4",
+      "side": "indoor",
+      "anchor_frame": "f01",
+      "x": 0.934375,
+      "y": 0.31640625,
+      "object_id": 1133,
+      "mpcat40": 1,
+      "observations": [
+       {
+        "frame_id": "f01",
+        "x": 0.934375,
+        "y": 0.31640625,
+        "source": "mesh_projection"
+       }
+      ]
+     },
+     {
+      "id": "E1",
+      "side": "exterior",
+      "anchor_frame": "f08",
+      "x": 0.221875,
+      "y": 0.72265625,
+      "object_id": 245,
+      "mpcat40": 1,
+      "observations": [
+       {
+        "frame_id": "f08",
+        "x": 0.2218749999999999,
+        "y": 0.7226562500000001,
+        "source": "mesh_projection"
+       },
+       {
+        "frame_id": "f09",
+        "x": 0.24705489694321847,
+        "y": 0.6313288210230339,
+        "source": "mesh_projection"
+       }
+      ]
+     },
+     {
+      "id": "E2",
+      "side": "exterior",
+      "anchor_frame": "f12",
+      "x": 0.859375,
+      "y": 0.12109375,
+      "object_id": 243,
+      "mpcat40": 17,
+      "observations": [
+       {
+        "frame_id": "f10",
+        "x": 0.7240954225698266,
+        "y": 0.1839561789331281,
+        "source": "mesh_projection"
+       },
+       {
+        "frame_id": "f11",
+        "x": 0.7090925689390867,
+        "y": 0.1329212249069449,
+        "source": "mesh_projection"
+       },
+       {
+        "frame_id": "f12",
+        "x": 0.859375,
+        "y": 0.12109375,
+        "source": "mesh_projection"
+       }
+      ]
+     },
+     {
+      "id": "E3",
+      "side": "exterior",
+      "anchor_frame": "f11",
+      "x": 0.290625,
+      "y": 0.36328125,
+      "object_id": 246,
+      "mpcat40": 1,
+      "observations": [
+       {
+        "frame_id": "f10",
+        "x": 0.5267773778858349,
+        "y": 0.3684593353536747,
+        "source": "mesh_projection"
+       },
+       {
+        "frame_id": "f11",
+        "x": 0.290625,
+        "y": 0.36328125,
+        "source": "mesh_projection"
+       },
+       {
+        "frame_id": "f12",
+        "x": 0.1894908896815967,
+        "y": 0.3513175245623308,
+        "source": "mesh_projection"
+       }
+      ]
+     },
+     {
+      "id": "E4",
+      "side": "exterior",
+      "anchor_frame": "f10",
+      "x": 0.959375,
+      "y": 0.93359375,
+      "object_id": 244,
+      "mpcat40": 40,
+      "observations": [
+       {
+        "frame_id": "f10",
+        "x": 0.959375,
+        "y": 0.93359375,
+        "source": "mesh_projection"
+       }
+      ]
+     }
+    ],
+    "directions": [
+     {
+      "id": "d1",
+      "text": "From directly above the exterior side of the marked boundary opening in image 7, vertically downward. Imagine overhead sunlight or vertically falling rain. Keep the real roof, walls and covers in place. The arrow marks the opening reference, not a ray. This is a hypothetical scenario, not observed weather.",
+      "reference_frame": "f07",
+      "x": 0.346875,
+      "y": 0.35546875
+     },
+     {
+      "id": "d2",
+      "text": "From the exterior side horizontally toward the marked boundary opening in image 7 and into the indoor room (opposite to the walk across the threshold). Imagine sunlight or wind-driven rain arriving sideways along that exterior-to-interior direction. Keep all other walls and covers in place. The arrow marks the opening reference, not a ray. This is a hypothetical scenario, not observed weather.",
+      "reference_frame": "f07",
+      "x": 0.346875,
+      "y": 0.35546875
+     }
+    ],
+    "boundary_boxes": [
+     {
+      "frame_id": "f01",
+      "x0": 0,
+      "y0": 0.28125,
+      "x1": 0.2375,
+      "y1": 0.734375
+     },
+     {
+      "frame_id": "f02",
+      "x0": 0.34375,
+      "y0": 0.265625,
+      "x1": 0.75625,
+      "y1": 0.8203125
+     }
+    ],
+    "setup_notes": "Collection inputs prepared from frozen RGB/masks/geometry. Directions are proposed hypothetical scenarios, not observed weather or approved research settings. Human scene/target validation and protocol approval remain pending.",
+    "setup_reviewed": false
+   },
+   {
+    "episode_id": "scene_028_Vvot9Ly1tCj_O599",
+    "disposition": "include",
+    "exclusion_reason": "",
+    "markers": [
+     {
+      "id": "I1",
+      "side": "indoor",
+      "anchor_frame": "f01",
+      "x": 0.459375,
+      "y": 0.87890625,
+      "object_id": 442,
+      "mpcat40": 2,
+      "observations": [
+       {
+        "frame_id": "f01",
+        "x": 0.459375,
+        "y": 0.8789062499999998,
+        "source": "mesh_projection"
+       }
+      ]
+     },
+     {
+      "id": "I2",
+      "side": "indoor",
+      "anchor_frame": "f01",
+      "x": 0.828125,
+      "y": 0.17578125,
+      "object_id": 408,
+      "mpcat40": 1,
+      "observations": [
+       {
+        "frame_id": "f01",
+        "x": 0.828125,
+        "y": 0.1757812500000001,
+        "source": "mesh_projection"
+       },
+       {
+        "frame_id": "f03",
+        "x": 0.483414883396332,
+        "y": 0.003913647733196468,
+        "source": "mesh_projection"
+       },
+       {
+        "frame_id": "f04",
+        "x": 0.05693627552471581,
+        "y": 0.128329777947783,
+        "source": "mesh_projection"
+       }
+      ]
+     },
+     {
+      "id": "I3",
+      "side": "indoor",
+      "anchor_frame": "f04",
+      "x": 0.853125,
+      "y": 0.10546875,
+      "object_id": 446,
+      "mpcat40": 17,
+      "observations": [
+       {
+        "frame_id": "f04",
+        "x": 0.853125,
+        "y": 0.10546875,
+        "source": "mesh_projection"
+       }
+      ]
+     },
+     {
+      "id": "I4",
+      "side": "indoor",
+      "anchor_frame": "f06",
+      "x": 0.803125,
+      "y": 0.51953125,
+      "object_id": 448,
+      "mpcat40": 9,
+      "observations": [
+       {
+        "frame_id": "f04",
+        "x": 0.7851803156421935,
+        "y": 0.5092777618095718,
+        "source": "mesh_projection"
+       },
+       {
+        "frame_id": "f05",
+        "x": 0.49492182034469645,
+        "y": 0.5116294857936189,
+        "source": "mesh_projection"
+       },
+       {
+        "frame_id": "f06",
+        "x": 0.803125,
+        "y": 0.51953125,
+        "source": "mesh_projection"
+       }
+      ]
+     },
+     {
+      "id": "E1",
+      "side": "exterior",
+      "anchor_frame": "f07",
+      "x": 0.890625,
+      "y": 0.76953125,
+      "object_id": 615,
+      "mpcat40": 2,
+      "observations": [
+       {
+        "frame_id": "f03",
+        "x": 0.8526257051302275,
+        "y": 0.7013458819325205,
+        "source": "mesh_projection"
+       },
+       {
+        "frame_id": "f06",
+        "x": 0.37526696595274955,
+        "y": 0.6830650495951701,
+        "source": "mesh_projection"
+       },
+       {
+        "frame_id": "f07",
+        "x": 0.8906250000000002,
+        "y": 0.76953125,
+        "source": "mesh_projection"
+       },
+       {
+        "frame_id": "f11",
+        "x": 0.5465823932771386,
+        "y": 0.7085135842081627,
+        "source": "mesh_projection"
+       },
+       {
+        "frame_id": "f12",
+        "x": 0.6692740328370107,
+        "y": 0.7131094166103601,
+        "source": "mesh_projection"
+       }
+      ]
+     },
+     {
+      "id": "E2",
+      "side": "exterior",
+      "anchor_frame": "f07",
+      "x": 0.271875,
+      "y": 0.48828125,
+      "object_id": 609,
+      "mpcat40": 1,
+      "observations": [
+       {
+        "frame_id": "f07",
+        "x": 0.271875,
+        "y": 0.48828125,
+        "source": "mesh_projection"
+       },
+       {
+        "frame_id": "f10",
+        "x": 0.6766936773737425,
+        "y": 0.5149441999561035,
+        "source": "mesh_projection"
+       },
+       {
+        "frame_id": "f11",
+        "x": 0.1239117064041797,
+        "y": 0.48486346005009573,
+        "source": "mesh_projection"
+       },
+       {
+        "frame_id": "f12",
+        "x": 0.24504844891949934,
+        "y": 0.49488817520623996,
+        "source": "mesh_projection"
+       }
+      ]
+     },
+     {
+      "id": "E3",
+      "side": "exterior",
+      "anchor_frame": "f11",
+      "x": 0.715625,
+      "y": 0.48828125,
+      "object_id": 586,
+      "mpcat40": 17,
+      "observations": [
+       {
+        "frame_id": "f01",
+        "x": 0.6340343821573978,
+        "y": 0.5054364899472743,
+        "source": "mesh_projection"
+       },
+       {
+        "frame_id": "f11",
+        "x": 0.715625,
+        "y": 0.48828125,
+        "source": "mesh_projection"
+       },
+       {
+        "frame_id": "f12",
+        "x": 0.7871590679375451,
+        "y": 0.49680141144628487,
+        "source": "mesh_projection"
+       }
+      ]
+     },
+     {
+      "id": "E4",
+      "side": "exterior",
+      "anchor_frame": "f11",
+      "x": 0.590625,
+      "y": 0.56640625,
+      "object_id": 592,
+      "mpcat40": 9,
+      "observations": [
+       {
+        "frame_id": "f06",
+        "x": 0.18038288131359828,
+        "y": 0.5598607568881522,
+        "source": "mesh_projection"
+       },
+       {
+        "frame_id": "f11",
+        "x": 0.590625,
+        "y": 0.56640625,
+        "source": "mesh_projection"
+       },
+       {
+        "frame_id": "f12",
+        "x": 0.6662045369806575,
+        "y": 0.5735256709185561,
+        "source": "mesh_projection"
+       }
+      ]
+     }
+    ],
+    "directions": [
+     {
+      "id": "d1",
+      "text": "From directly above the exterior side of the marked boundary opening in image 9, vertically downward. Imagine overhead sunlight or vertically falling rain. Keep the real roof, walls and covers in place. The arrow marks the opening reference, not a ray. This is a hypothetical scenario, not observed weather.",
+      "reference_frame": "f09",
+      "x": 0.078125,
+      "y": 0.09765625
+     },
+     {
+      "id": "d2",
+      "text": "From the exterior side horizontally toward the marked boundary opening in image 9 and into the indoor room (opposite to the walk across the threshold). Imagine sunlight or wind-driven rain arriving sideways along that exterior-to-interior direction. Keep all other walls and covers in place. The arrow marks the opening reference, not a ray. This is a hypothetical scenario, not observed weather.",
+      "reference_frame": "f09",
+      "x": 0.078125,
+      "y": 0.09765625
+     }
+    ],
+    "boundary_boxes": [
+     {
+      "frame_id": "f04",
+      "x0": 0.71875,
+      "y0": 0.25,
+      "x1": 0.9375,
+      "y1": 0.796875
+     },
+     {
+      "frame_id": "f05",
+      "x0": 0.4,
+      "y0": 0.109375,
+      "x1": 0.7125,
+      "y1": 0.921875
+     }
+    ],
+    "setup_notes": "Collection inputs prepared from frozen RGB/masks/geometry. Directions are proposed hypothetical scenarios, not observed weather or approved research settings. Human scene/target validation and protocol approval remain pending.",
+    "setup_reviewed": false
+   },
+   {
+    "episode_id": "scene_006_2azQ1b91cZZ_O91",
+    "disposition": "include",
+    "exclusion_reason": "",
+    "markers": [
+     {
+      "id": "I1",
+      "side": "indoor",
+      "anchor_frame": "f02",
+      "x": 0.484375,
+      "y": 0.94140625,
+      "object_id": 118,
+      "mpcat40": 2,
+      "observations": [
+       {
+        "frame_id": "f01",
+        "x": 0.5291061631141504,
+        "y": 0.8057550620428617,
+        "source": "mesh_projection"
+       },
+       {
+        "frame_id": "f02",
+        "x": 0.484375,
+        "y": 0.94140625,
+        "source": "mesh_projection"
+       }
+      ]
+     },
+     {
+      "id": "I2",
+      "side": "indoor",
+      "anchor_frame": "f02",
+      "x": 0.821875,
+      "y": 0.44140625,
+      "object_id": 55,
+      "mpcat40": 1,
+      "observations": [
+       {
+        "frame_id": "f01",
+        "x": 0.7274507962158105,
+        "y": 0.46711226000674777,
+        "source": "mesh_projection"
+       },
+       {
+        "frame_id": "f02",
+        "x": 0.821875,
+        "y": 0.44140625,
+        "source": "mesh_projection"
+       }
+      ]
+     },
+     {
+      "id": "I3",
+      "side": "indoor",
+      "anchor_frame": "f03",
+      "x": 0.421875,
+      "y": 0.14453125,
+      "object_id": 86,
+      "mpcat40": 17,
+      "observations": [
+       {
+        "frame_id": "f01",
+        "x": 0.2678648724362545,
+        "y": 0.2826815728402293,
+        "source": "mesh_projection"
+       },
+       {
+        "frame_id": "f02",
+        "x": 0.1484823260307367,
+        "y": 0.2155270654774577,
+        "source": "mesh_projection"
+       },
+       {
+        "frame_id": "f03",
+        "x": 0.42187499999999983,
+        "y": 0.14453124999999978,
+        "source": "mesh_projection"
+       },
+       {
+        "frame_id": "f04",
+        "x": 0.49302519417931523,
+        "y": 0.0018726246539658709,
+        "source": "mesh_projection"
+       }
+      ]
+     },
+     {
+      "id": "I4",
+      "side": "indoor",
+      "anchor_frame": "f05",
+      "x": 0.171875,
+      "y": 0.68359375,
+      "object_id": 101,
+      "mpcat40": 4,
+      "observations": [
+       {
+        "frame_id": "f03",
+        "x": 0.15492991656909702,
+        "y": 0.5492572521177694,
+        "source": "mesh_projection"
+       },
+       {
+        "frame_id": "f04",
+        "x": 0.1369012475344021,
+        "y": 0.5654360284508015,
+        "source": "mesh_projection"
+       },
+       {
+        "frame_id": "f05",
+        "x": 0.17187500000000006,
+        "y": 0.6835937500000001,
+        "source": "mesh_projection"
+       }
+      ]
+     },
+     {
+      "id": "E1",
+      "side": "exterior",
+      "anchor_frame": "f07",
+      "x": 0.284375,
+      "y": 0.94921875,
+      "object_id": 181,
+      "mpcat40": 2,
+      "observations": [
+       {
+        "frame_id": "f05",
+        "x": 0.7720746162234894,
+        "y": 0.8168146916563223,
+        "source": "mesh_projection"
+       },
+       {
+        "frame_id": "f06",
+        "x": 0.794279104092781,
+        "y": 0.8811408708282831,
+        "source": "mesh_projection"
+       },
+       {
+        "frame_id": "f07",
+        "x": 0.28437500000000004,
+        "y": 0.94921875,
+        "source": "mesh_projection"
+       }
+      ]
+     },
+     {
+      "id": "E2",
+      "side": "exterior",
+      "anchor_frame": "f10",
+      "x": 0.621875,
+      "y": 0.52734375,
+      "object_id": 172,
+      "mpcat40": 1,
+      "observations": [
+       {
+        "frame_id": "f09",
+        "x": 0.6124898937670904,
+        "y": 0.5008446311293602,
+        "source": "mesh_projection"
+       },
+       {
+        "frame_id": "f10",
+        "x": 0.621875,
+        "y": 0.52734375,
+        "source": "mesh_projection"
+       },
+       {
+        "frame_id": "f11",
+        "x": 0.11456077157222526,
+        "y": 0.481768776891878,
+        "source": "mesh_projection"
+       }
+      ]
+     },
+     {
+      "id": "E3",
+      "side": "exterior",
+      "anchor_frame": "f11",
+      "x": 0.665625,
+      "y": 0.70703125,
+      "object_id": 178,
+      "mpcat40": 4,
+      "observations": [
+       {
+        "frame_id": "f09",
+        "x": 0.9204193266841301,
+        "y": 0.5240090484661792,
+        "source": "mesh_projection"
+       },
+       {
+        "frame_id": "f11",
+        "x": 0.6656249999999997,
+        "y": 0.7070312499999998,
+        "source": "mesh_projection"
+       },
+       {
+        "frame_id": "f12",
+        "x": 0.4043754985497078,
+        "y": 0.6259284343299459,
+        "source": "mesh_projection"
+       }
+      ]
+     },
+     {
+      "id": "E4",
+      "side": "exterior",
+      "anchor_frame": "f07",
+      "x": 0.446875,
+      "y": 0.97265625,
+      "object_id": 171,
+      "mpcat40": 2,
+      "observations": [
+       {
+        "frame_id": "f05",
+        "x": 0.8664304902566793,
+        "y": 0.8468808847269391,
+        "source": "mesh_projection"
+       },
+       {
+        "frame_id": "f06",
+        "x": 0.9160783228917488,
+        "y": 0.9257246780085207,
+        "source": "mesh_projection"
+       },
+       {
+        "frame_id": "f07",
+        "x": 0.4468749999999999,
+        "y": 0.9726562499999999,
+        "source": "mesh_projection"
+       }
+      ]
+     }
+    ],
+    "directions": [
+     {
+      "id": "d1",
+      "text": "From directly above the exterior side of the marked boundary opening in image 6, vertically downward. Imagine overhead sunlight or vertically falling rain. Keep the real roof, walls and covers in place. The arrow marks the opening reference, not a ray. This is a hypothetical scenario, not observed weather.",
+      "reference_frame": "f06",
+      "x": 0.296875,
+      "y": 0.51171875
+     },
+     {
+      "id": "d2",
+      "text": "From the exterior side horizontally toward the marked boundary opening in image 6 and into the indoor room (opposite to the walk across the threshold). Imagine sunlight or wind-driven rain arriving sideways along that exterior-to-interior direction. Keep all other walls and covers in place. The arrow marks the opening reference, not a ray. This is a hypothetical scenario, not observed weather.",
+      "reference_frame": "f06",
+      "x": 0.296875,
+      "y": 0.51171875
+     }
+    ],
+    "boundary_boxes": [
+     {
+      "frame_id": "f01",
+      "x0": 0.11875,
+      "y0": 0.359375,
+      "x1": 0.35,
+      "y1": 0.6953125
+     },
+     {
+      "frame_id": "f02",
+      "x0": 0,
+      "y0": 0.328125,
+      "x1": 0.26875,
+      "y1": 0.65625
+     }
+    ],
+    "setup_notes": "Collection inputs prepared from frozen RGB/masks/geometry. Directions are proposed hypothetical scenarios, not observed weather or approved research settings. Human scene/target validation and protocol approval remain pending.",
+    "setup_reviewed": false
+   },
+   {
+    "episode_id": "scene_015_D7N2EKCX4Sj_O628",
+    "disposition": "include",
+    "exclusion_reason": "",
+    "markers": [
+     {
+      "id": "I1",
+      "side": "indoor",
+      "anchor_frame": "f02",
+      "x": 0.803125,
+      "y": 0.39453125,
+      "object_id": 467,
+      "mpcat40": 1,
+      "observations": [
+       {
+        "frame_id": "f02",
+        "x": 0.8031250000000002,
+        "y": 0.39453125,
+        "source": "mesh_projection"
+       }
+      ]
+     },
+     {
+      "id": "I2",
+      "side": "indoor",
+      "anchor_frame": "f01",
+      "x": 0.178125,
+      "y": 0.09765625,
+      "object_id": 455,
+      "mpcat40": 17,
+      "observations": [
+       {
+        "frame_id": "f01",
+        "x": 0.17812500000000023,
+        "y": 0.09765625000000011,
+        "source": "mesh_projection"
+       }
+      ]
+     },
+     {
+      "id": "I3",
+      "side": "indoor",
+      "anchor_frame": "f05",
+      "x": 0.703125,
+      "y": 0.44140625,
+      "object_id": 464,
+      "mpcat40": 9,
+      "observations": [
+       {
+        "frame_id": "f01",
+        "x": 0.6362610082992031,
+        "y": 0.4702172531176241,
+        "source": "mesh_projection"
+       },
+       {
+        "frame_id": "f03",
+        "x": 0.4291901166689338,
+        "y": 0.4735112596927912,
+        "source": "mesh_projection"
+       },
+       {
+        "frame_id": "f04",
+        "x": 0.8266022735525892,
+        "y": 0.4588860658693439,
+        "source": "mesh_projection"
+       },
+       {
+        "frame_id": "f05",
+        "x": 0.703125,
+        "y": 0.44140625,
+        "source": "mesh_projection"
+       }
+      ]
+     },
+     {
+      "id": "I4",
+      "side": "indoor",
+      "anchor_frame": "f03",
+      "x": 0.809375,
+      "y": 0.90234375,
+      "object_id": 473,
+      "mpcat40": 1,
+      "observations": [
+       {
+        "frame_id": "f01",
+        "x": 0.9138519728357565,
+        "y": 0.8088980699943342,
+        "source": "mesh_projection"
+       },
+       {
+        "frame_id": "f02",
+        "x": 0.23003470517617863,
+        "y": 0.7594596124860811,
+        "source": "mesh_projection"
+       },
+       {
+        "frame_id": "f03",
+        "x": 0.8093749999999996,
+        "y": 0.90234375,
+        "source": "mesh_projection"
+       }
+      ]
+     },
+     {
+      "id": "E1",
+      "side": "exterior",
+      "anchor_frame": "f11",
+      "x": 0.296875,
+      "y": 0.62890625,
+      "object_id": 631,
+      "mpcat40": 1,
+      "observations": [
+       {
+        "frame_id": "f11",
+        "x": 0.2968749999999997,
+        "y": 0.62890625,
+        "source": "mesh_projection"
+       },
+       {
+        "frame_id": "f12",
+        "x": 0.8112450963683704,
+        "y": 0.5599269600478693,
+        "source": "mesh_projection"
+       }
+      ]
+     },
+     {
+      "id": "E2",
+      "side": "exterior",
+      "anchor_frame": "f09",
+      "x": 0.821875,
+      "y": 0.04296875,
+      "object_id": 627,
+      "mpcat40": 17,
+      "observations": [
+       {
+        "frame_id": "f09",
+        "x": 0.821875,
+        "y": 0.04296875,
+        "source": "mesh_projection"
+       }
+      ]
+     },
+     {
+      "id": "E3",
+      "side": "exterior",
+      "anchor_frame": "f07",
+      "x": 0.678125,
+      "y": 0.55078125,
+      "object_id": 635,
+      "mpcat40": 9,
+      "observations": [
+       {
+        "frame_id": "f05",
+        "x": 0.9082135897873582,
+        "y": 0.5894024948792147,
+        "source": "mesh_projection"
+       },
+       {
+        "frame_id": "f06",
+        "x": 0.7951804351382736,
+        "y": 0.5406314913871331,
+        "source": "mesh_projection"
+       },
+       {
+        "frame_id": "f07",
+        "x": 0.6781250000000006,
+        "y": 0.55078125,
+        "source": "mesh_projection"
+       },
+       {
+        "frame_id": "f09",
+        "x": 0.869347563914823,
+        "y": 0.5055546070569333,
+        "source": "mesh_projection"
+       }
+      ]
+     },
+     {
+      "id": "E4",
+      "side": "exterior",
+      "anchor_frame": "f12",
+      "x": 0.540625,
+      "y": 0.84765625,
+      "object_id": 626,
+      "mpcat40": 30,
+      "observations": [
+       {
+        "frame_id": "f12",
+        "x": 0.5406249999999999,
+        "y": 0.84765625,
+        "source": "mesh_projection"
+       }
+      ]
+     }
+    ],
+    "directions": [
+     {
+      "id": "d1",
+      "text": "From directly above the exterior side of the marked boundary opening in image 8, vertically downward. Imagine overhead sunlight or vertically falling rain. Keep the real roof, walls and covers in place. The arrow marks the opening reference, not a ray. This is a hypothetical scenario, not observed weather.",
+      "reference_frame": "f08",
+      "x": 0.115625,
+      "y": 0.77734375
+     },
+     {
+      "id": "d2",
+      "text": "From the exterior side horizontally toward the marked boundary opening in image 8 and into the indoor room (opposite to the walk across the threshold). Imagine sunlight or wind-driven rain arriving sideways along that exterior-to-interior direction. Keep all other walls and covers in place. The arrow marks the opening reference, not a ray. This is a hypothetical scenario, not observed weather.",
+      "reference_frame": "f08",
+      "x": 0.115625,
+      "y": 0.77734375
+     }
+    ],
+    "boundary_boxes": [
+     {
+      "frame_id": "f01",
+      "x0": 0.5875,
+      "y0": 0.296875,
+      "x1": 0.9,
+      "y1": 0.890625
+     },
+     {
+      "frame_id": "f03",
+      "x0": 0.3375,
+      "y0": 0.2578125,
+      "x1": 0.74375,
+      "y1": 1
+     }
+    ],
+    "setup_notes": "Collection inputs prepared from frozen RGB/masks/geometry. Directions are proposed hypothetical scenarios, not observed weather or approved research settings. Human scene/target validation and protocol approval remain pending.",
+    "setup_reviewed": false
+   },
+   {
+    "episode_id": "scene_033_cV4RVeZvu5T_O2",
+    "disposition": "include",
+    "exclusion_reason": "",
+    "markers": [
+     {
+      "id": "I1",
+      "side": "indoor",
+      "anchor_frame": "f03",
+      "x": 0.384375,
+      "y": 0.86328125,
+      "object_id": 51,
+      "mpcat40": 2,
+      "observations": [
+       {
+        "frame_id": "f02",
+        "x": 0.22845593799482308,
+        "y": 0.9850717786222137,
+        "source": "mesh_projection"
+       },
+       {
+        "frame_id": "f03",
+        "x": 0.384375,
+        "y": 0.8632812499999999,
+        "source": "mesh_projection"
+       }
+      ]
+     },
+     {
+      "id": "I2",
+      "side": "indoor",
+      "anchor_frame": "f03",
+      "x": 0.846875,
+      "y": 0.80859375,
+      "object_id": 3,
+      "mpcat40": 1,
+      "observations": [
+       {
+        "frame_id": "f03",
+        "x": 0.846875,
+        "y": 0.8085937500000009,
+        "source": "mesh_projection"
+       }
+      ]
+     },
+     {
+      "id": "I3",
+      "side": "indoor",
+      "anchor_frame": "f01",
+      "x": 0.653125,
+      "y": 0.18359375,
+      "object_id": 34,
+      "mpcat40": 17,
+      "observations": [
+       {
+        "frame_id": "f01",
+        "x": 0.653125,
+        "y": 0.18359375000000022,
+        "source": "mesh_projection"
+       },
+       {
+        "frame_id": "f02",
+        "x": 0.41352814857746284,
+        "y": 0.2880702467623648,
+        "source": "mesh_projection"
+       }
+      ]
+     },
+     {
+      "id": "I4",
+      "side": "indoor",
+      "anchor_frame": "f01",
+      "x": 0.965625,
+      "y": 0.60546875,
+      "object_id": 43,
+      "mpcat40": 9,
+      "observations": [
+       {
+        "frame_id": "f01",
+        "x": 0.965625,
+        "y": 0.6054687499999998,
+        "source": "mesh_projection"
+       }
+      ]
+     },
+     {
+      "id": "E1",
+      "side": "exterior",
+      "anchor_frame": "f10",
+      "x": 0.603125,
+      "y": 0.47265625,
+      "object_id": 20,
+      "mpcat40": 2,
+      "observations": [
+       {
+        "frame_id": "f09",
+        "x": 0.8795665530120791,
+        "y": 0.9243803302578413,
+        "source": "mesh_projection"
+       },
+       {
+        "frame_id": "f10",
+        "x": 0.603125,
+        "y": 0.47265625,
+        "source": "mesh_projection"
+       }
+      ]
+     },
+     {
+      "id": "E2",
+      "side": "exterior",
+      "anchor_frame": "f07",
+      "x": 0.315625,
+      "y": 0.61328125,
+      "object_id": 24,
+      "mpcat40": 1,
+      "observations": [
+       {
+        "frame_id": "f05",
+        "x": 0.4396278451250639,
+        "y": 0.5570495872781906,
+        "source": "mesh_projection"
+       },
+       {
+        "frame_id": "f06",
+        "x": 0.8934454890097563,
+        "y": 0.5923589876893819,
+        "source": "mesh_projection"
+       },
+       {
+        "frame_id": "f07",
+        "x": 0.3156249999999998,
+        "y": 0.6132812499999997,
+        "source": "mesh_projection"
+       },
+       {
+        "frame_id": "f08",
+        "x": 0.38084494365101873,
+        "y": 0.5941492451201321,
+        "source": "mesh_projection"
+       }
+      ]
+     },
+     {
+      "id": "E3",
+      "side": "exterior",
+      "anchor_frame": "f11",
+      "x": 0.371875,
+      "y": 0.16015625,
+      "object_id": 22,
+      "mpcat40": 17,
+      "observations": [
+       {
+        "frame_id": "f11",
+        "x": 0.371875,
+        "y": 0.16015624999999978,
+        "source": "mesh_projection"
+       },
+       {
+        "frame_id": "f12",
+        "x": 0.4856911936948918,
+        "y": 0.030330352321043863,
+        "source": "mesh_projection"
+       }
+      ]
+     },
+     {
+      "id": "E4",
+      "side": "exterior",
+      "anchor_frame": "f12",
+      "x": 0.715625,
+      "y": 0.56640625,
+      "object_id": 21,
+      "mpcat40": 1,
+      "observations": [
+       {
+        "frame_id": "f08",
+        "x": 0.2764186969801178,
+        "y": 0.5000913042217368,
+        "source": "mesh_projection"
+       },
+       {
+        "frame_id": "f09",
+        "x": 0.5316451202459691,
+        "y": 0.4948842874948006,
+        "source": "mesh_projection"
+       },
+       {
+        "frame_id": "f12",
+        "x": 0.715625,
+        "y": 0.5664062500000002,
+        "source": "mesh_projection"
+       }
+      ]
+     }
+    ],
+    "directions": [
+     {
+      "id": "d1",
+      "text": "From directly above the exterior side of the marked boundary opening in image 5, vertically downward. Imagine overhead sunlight or vertically falling rain. Keep the real roof, walls and covers in place. The arrow marks the opening reference, not a ray. This is a hypothetical scenario, not observed weather.",
+      "reference_frame": "f05",
+      "x": 0.809375,
+      "y": 0.72265625
+     },
+     {
+      "id": "d2",
+      "text": "From the exterior side horizontally toward the marked boundary opening in image 5 and into the indoor room (opposite to the walk across the threshold). Imagine sunlight or wind-driven rain arriving sideways along that exterior-to-interior direction. Keep all other walls and covers in place. The arrow marks the opening reference, not a ray. This is a hypothetical scenario, not observed weather.",
+      "reference_frame": "f05",
+      "x": 0.809375,
+      "y": 0.72265625
+     }
+    ],
+    "boundary_boxes": [
+     {
+      "frame_id": "f04",
+      "x0": 0.65625,
+      "y0": 0.2109375,
+      "x1": 0.99375,
+      "y1": 1
+     },
+     {
+      "frame_id": "f05",
+      "x0": 0.61875,
+      "y0": 0,
+      "x1": 1,
+      "y1": 1
+     }
+    ],
+    "setup_notes": "Collection inputs prepared from frozen RGB/masks/geometry. Directions are proposed hypothetical scenarios, not observed weather or approved research settings. Human scene/target validation and protocol approval remain pending.",
+    "setup_reviewed": false
+   },
+   {
+    "episode_id": "scene_034_e9zR4mvMWw7_O142",
+    "disposition": "include",
+    "exclusion_reason": "",
+    "markers": [
+     {
+      "id": "I1",
+      "side": "indoor",
+      "anchor_frame": "f01",
+      "x": 0.753125,
+      "y": 0.87890625,
+      "object_id": 188,
+      "mpcat40": 2,
+      "observations": [
+       {
+        "frame_id": "f01",
+        "x": 0.753125,
+        "y": 0.87890625,
+        "source": "mesh_projection"
+       },
+       {
+        "frame_id": "f09",
+        "x": 0.8567757858484963,
+        "y": 0.9122749299352633,
+        "source": "mesh_projection"
+       }
+      ]
+     },
+     {
+      "id": "I2",
+      "side": "indoor",
+      "anchor_frame": "f04",
+      "x": 0.696875,
+      "y": 0.47265625,
+      "object_id": 182,
+      "mpcat40": 1,
+      "observations": [
+       {
+        "frame_id": "f02",
+        "x": 0.937783522483782,
+        "y": 0.4351809326316175,
+        "source": "mesh_projection"
+       },
+       {
+        "frame_id": "f04",
+        "x": 0.6968750000000001,
+        "y": 0.47265625,
+        "source": "mesh_projection"
+       },
+       {
+        "frame_id": "f05",
+        "x": 0.21747696786300455,
+        "y": 0.4891614070252489,
+        "source": "mesh_projection"
+       },
+       {
+        "frame_id": "f06",
+        "x": 0.4357031448694591,
+        "y": 0.4619246535350704,
+        "source": "mesh_projection"
+       },
+       {
+        "frame_id": "f09",
+        "x": 0.7727858377205165,
+        "y": 0.502225035798658,
+        "source": "mesh_projection"
+       }
+      ]
+     },
+     {
+      "id": "I3",
+      "side": "indoor",
+      "anchor_frame": "f05",
+      "x": 0.634375,
+      "y": 0.19921875,
+      "object_id": 183,
+      "mpcat40": 17,
+      "observations": [
+       {
+        "frame_id": "f01",
+        "x": 0.43036117220645365,
+        "y": 0.05026372796414613,
+        "source": "mesh_projection"
+       },
+       {
+        "frame_id": "f05",
+        "x": 0.6343749999999998,
+        "y": 0.1992187499999999,
+        "source": "mesh_projection"
+       },
+       {
+        "frame_id": "f06",
+        "x": 0.8978161009883323,
+        "y": 0.12355198733876305,
+        "source": "mesh_projection"
+       },
+       {
+        "frame_id": "f07",
+        "x": 0.9890567760356841,
+        "y": 0.20382371495390839,
+        "source": "mesh_projection"
+       }
+      ]
+     },
+     {
+      "id": "I4",
+      "side": "indoor",
+      "anchor_frame": "f01",
+      "x": 0.315625,
+      "y": 0.51953125,
+      "object_id": 189,
+      "mpcat40": 9,
+      "observations": [
+       {
+        "frame_id": "f01",
+        "x": 0.31562500000000004,
+        "y": 0.51953125,
+        "source": "mesh_projection"
+       }
+      ]
+     },
+     {
+      "id": "E1",
+      "side": "exterior",
+      "anchor_frame": "f10",
+      "x": 0.540625,
+      "y": 0.92578125,
+      "object_id": 163,
+      "mpcat40": 2,
+      "observations": [
+       {
+        "frame_id": "f10",
+        "x": 0.5406249999999999,
+        "y": 0.92578125,
+        "source": "mesh_projection"
+       }
+      ]
+     },
+     {
+      "id": "E2",
+      "side": "exterior",
+      "anchor_frame": "f12",
+      "x": 0.284375,
+      "y": 0.65234375,
+      "object_id": 143,
+      "mpcat40": 1,
+      "observations": [
+       {
+        "frame_id": "f09",
+        "x": 0.034093481491091725,
+        "y": 0.5574549680939269,
+        "source": "mesh_projection"
+       },
+       {
+        "frame_id": "f11",
+        "x": 0.7726086479441193,
+        "y": 0.5768770633697442,
+        "source": "mesh_projection"
+       },
+       {
+        "frame_id": "f12",
+        "x": 0.2843749999999997,
+        "y": 0.6523437499999998,
+        "source": "mesh_projection"
+       }
+      ]
+     },
+     {
+      "id": "E3",
+      "side": "exterior",
+      "anchor_frame": "f08",
+      "x": 0.246875,
+      "y": 0.23828125,
+      "object_id": 138,
+      "mpcat40": 17,
+      "observations": [
+       {
+        "frame_id": "f08",
+        "x": 0.24687499999999996,
+        "y": 0.23828125000000022,
+        "source": "mesh_projection"
+       },
+       {
+        "frame_id": "f09",
+        "x": 0.42968747916384376,
+        "y": 0.09627833890326531,
+        "source": "mesh_projection"
+       }
+      ]
+     },
+     {
+      "id": "E4",
+      "side": "exterior",
+      "anchor_frame": "f12",
+      "x": 0.771875,
+      "y": 0.44140625,
+      "object_id": 140,
+      "mpcat40": 9,
+      "observations": [
+       {
+        "frame_id": "f09",
+        "x": 0.10154667798334546,
+        "y": 0.52649003134013,
+        "source": "mesh_projection"
+       },
+       {
+        "frame_id": "f10",
+        "x": 0.6436318026389467,
+        "y": 0.5026740653394848,
+        "source": "mesh_projection"
+       },
+       {
+        "frame_id": "f12",
+        "x": 0.771875,
+        "y": 0.44140625,
+        "source": "mesh_projection"
+       }
+      ]
+     }
+    ],
+    "directions": [
+     {
+      "id": "d1",
+      "text": "From directly above the exterior side of the marked boundary opening in image 8, vertically downward. Imagine overhead sunlight or vertically falling rain. Keep the real roof, walls and covers in place. The arrow marks the opening reference, not a ray. This is a hypothetical scenario, not observed weather.",
+      "reference_frame": "f08",
+      "x": 0.909375,
+      "y": 0.36328125
+     },
+     {
+      "id": "d2",
+      "text": "From the exterior side horizontally toward the marked boundary opening in image 8 and into the indoor room (opposite to the walk across the threshold). Imagine sunlight or wind-driven rain arriving sideways along that exterior-to-interior direction. Keep all other walls and covers in place. The arrow marks the opening reference, not a ray. This is a hypothetical scenario, not observed weather.",
+      "reference_frame": "f08",
+      "x": 0.909375,
+      "y": 0.36328125
+     }
+    ],
+    "boundary_boxes": [
+     {
+      "frame_id": "f01",
+      "x0": 0.55625,
+      "y0": 0.375,
+      "x1": 0.825,
+      "y1": 0.75
+     },
+     {
+      "frame_id": "f02",
+      "x0": 0.28125,
+      "y0": 0.3515625,
+      "x1": 0.63125,
+      "y1": 0.8515625
+     }
+    ],
+    "setup_notes": "Collection inputs prepared from frozen RGB/masks/geometry. Directions are proposed hypothetical scenarios, not observed weather or approved research settings. Human scene/target validation and protocol approval remain pending.",
+    "setup_reviewed": false
+   },
+   {
+    "episode_id": "scene_009_5ZKStnWn8Zo_O88",
+    "disposition": "include",
+    "exclusion_reason": "",
+    "markers": [
+     {
+      "id": "I1",
+      "side": "indoor",
+      "anchor_frame": "f03",
+      "x": 0.803125,
+      "y": 0.89453125,
+      "object_id": 141,
+      "mpcat40": 2,
+      "observations": [
+       {
+        "frame_id": "f02",
+        "x": 0.8953404170702164,
+        "y": 0.8129556434482554,
+        "source": "mesh_projection"
+       },
+       {
+        "frame_id": "f03",
+        "x": 0.8031249999999999,
+        "y": 0.89453125,
+        "source": "mesh_projection"
+       }
+      ]
+     },
+     {
+      "id": "I2",
+      "side": "indoor",
+      "anchor_frame": "f02",
+      "x": 0.296875,
+      "y": 0.15234375,
+      "object_id": 8,
+      "mpcat40": 1,
+      "observations": [
+       {
+        "frame_id": "f02",
+        "x": 0.2968750000000001,
+        "y": 0.15234375,
+        "source": "mesh_projection"
+       }
+      ]
+     },
+     {
+      "id": "I3",
+      "side": "indoor",
+      "anchor_frame": "f03",
+      "x": 0.734375,
+      "y": 0.18359375,
+      "object_id": 80,
+      "mpcat40": 17,
+      "observations": [
+       {
+        "frame_id": "f02",
+        "x": 0.8302644646318686,
+        "y": 0.26279937530966757,
+        "source": "mesh_projection"
+       },
+       {
+        "frame_id": "f03",
+        "x": 0.734375,
+        "y": 0.1835937499999999,
+        "source": "mesh_projection"
+       }
+      ]
+     },
+     {
+      "id": "I4",
+      "side": "indoor",
+      "anchor_frame": "f05",
+      "x": 0.865625,
+      "y": 0.41796875,
+      "object_id": 139,
+      "mpcat40": 9,
+      "observations": [
+       {
+        "frame_id": "f03",
+        "x": 0.302588345019055,
+        "y": 0.46473780363756967,
+        "source": "mesh_projection"
+       },
+       {
+        "frame_id": "f04",
+        "x": 0.7971345994101364,
+        "y": 0.48005301253141286,
+        "source": "mesh_projection"
+       },
+       {
+        "frame_id": "f05",
+        "x": 0.865625,
+        "y": 0.41796875,
+        "source": "mesh_projection"
+       }
+      ]
+     },
+     {
+      "id": "E1",
+      "side": "exterior",
+      "anchor_frame": "f09",
+      "x": 0.565625,
+      "y": 0.88671875,
+      "object_id": 162,
+      "mpcat40": 2,
+      "observations": [
+       {
+        "frame_id": "f09",
+        "x": 0.565625,
+        "y": 0.8867187499999999,
+        "source": "mesh_projection"
+       }
+      ]
+     },
+     {
+      "id": "E2",
+      "side": "exterior",
+      "anchor_frame": "f12",
+      "x": 0.703125,
+      "y": 0.43359375,
+      "object_id": 146,
+      "mpcat40": 1,
+      "observations": [
+       {
+        "frame_id": "f07",
+        "x": 0.05970219770562215,
+        "y": 0.48821609927312615,
+        "source": "mesh_projection"
+       },
+       {
+        "frame_id": "f08",
+        "x": 0.1119763377625759,
+        "y": 0.4663683066304567,
+        "source": "mesh_projection"
+       },
+       {
+        "frame_id": "f09",
+        "x": 0.6946845695906454,
+        "y": 0.4770400122314583,
+        "source": "mesh_projection"
+       },
+       {
+        "frame_id": "f10",
+        "x": 0.7735474830466618,
+        "y": 0.4693245948993331,
+        "source": "mesh_projection"
+       },
+       {
+        "frame_id": "f11",
+        "x": 0.5316312832259117,
+        "y": 0.4464602301089602,
+        "source": "mesh_projection"
+       },
+       {
+        "frame_id": "f12",
+        "x": 0.7031250000000002,
+        "y": 0.43359375,
+        "source": "mesh_projection"
+       }
+      ]
+     },
+     {
+      "id": "E3",
+      "side": "exterior",
+      "anchor_frame": "f10",
+      "x": 0.571875,
+      "y": 0.17578125,
+      "object_id": 147,
+      "mpcat40": 17,
+      "observations": [
+       {
+        "frame_id": "f10",
+        "x": 0.5718750000000001,
+        "y": 0.17578125,
+        "source": "mesh_projection"
+       }
+      ]
+     },
+     {
+      "id": "E4",
+      "side": "exterior",
+      "anchor_frame": "f12",
+      "x": 0.078125,
+      "y": 0.05078125,
+      "object_id": 158,
+      "mpcat40": 4,
+      "observations": [
+       {
+        "frame_id": "f08",
+        "x": 0.06723011097688207,
+        "y": 0.39177429319468926,
+        "source": "mesh_projection"
+       },
+       {
+        "frame_id": "f09",
+        "x": 0.6415391141460601,
+        "y": 0.3955156159762012,
+        "source": "mesh_projection"
+       },
+       {
+        "frame_id": "f10",
+        "x": 0.7083499906279516,
+        "y": 0.35641128948401424,
+        "source": "mesh_projection"
+       },
+       {
+        "frame_id": "f11",
+        "x": 0.2454027100697087,
+        "y": 0.26355923428323824,
+        "source": "mesh_projection"
+       },
+       {
+        "frame_id": "f12",
+        "x": 0.07812500000000026,
+        "y": 0.050781250000000444,
+        "source": "mesh_projection"
+       }
+      ]
+     }
+    ],
+    "directions": [
+     {
+      "id": "d1",
+      "text": "From directly above the exterior side of the marked boundary opening in image 6, vertically downward. Imagine overhead sunlight or vertically falling rain. Keep the real roof, walls and covers in place. The arrow marks the opening reference, not a ray. This is a hypothetical scenario, not observed weather.",
+      "reference_frame": "f06",
+      "x": 0.496875,
+      "y": 0.16796875
+     },
+     {
+      "id": "d2",
+      "text": "From the exterior side horizontally toward the marked boundary opening in image 6 and into the indoor room (opposite to the walk across the threshold). Imagine sunlight or wind-driven rain arriving sideways along that exterior-to-interior direction. Keep all other walls and covers in place. The arrow marks the opening reference, not a ray. This is a hypothetical scenario, not observed weather.",
+      "reference_frame": "f06",
+      "x": 0.496875,
+      "y": 0.16796875
+     }
+    ],
+    "boundary_boxes": [
+     {
+      "frame_id": "f03",
+      "x0": 0.18125,
+      "y0": 0.390625,
+      "x1": 0.28125,
+      "y1": 0.734375
+     },
+     {
+      "frame_id": "f04",
+      "x0": 0.63125,
+      "y0": 0.3828125,
+      "x1": 0.76875,
+      "y1": 0.828125
+     }
+    ],
+    "setup_notes": "Collection inputs prepared from frozen RGB/masks/geometry. Directions are proposed hypothetical scenarios, not observed weather or approved research settings. Human scene/target validation and protocol approval remain pending.",
+    "setup_reviewed": false
+   },
+   {
+    "episode_id": "scene_018_EDJbREhghzL_O5",
+    "disposition": "include",
+    "exclusion_reason": "",
+    "markers": [
+     {
+      "id": "I1",
+      "side": "indoor",
+      "anchor_frame": "f02",
+      "x": 0.253125,
+      "y": 0.91796875,
+      "object_id": 107,
+      "mpcat40": 2,
+      "observations": [
+       {
+        "frame_id": "f02",
+        "x": 0.25312500000000004,
+        "y": 0.91796875,
+        "source": "mesh_projection"
+       }
+      ]
+     },
+     {
+      "id": "I2",
+      "side": "indoor",
+      "anchor_frame": "f05",
+      "x": 0.496875,
+      "y": 0.32421875,
+      "object_id": 114,
+      "mpcat40": 1,
+      "observations": [
+       {
+        "frame_id": "f05",
+        "x": 0.4968750000000002,
+        "y": 0.32421875,
+        "source": "mesh_projection"
+       },
+       {
+        "frame_id": "f06",
+        "x": 0.30258939746376295,
+        "y": 0.37377608733011547,
+        "source": "mesh_projection"
+       },
+       {
+        "frame_id": "f07",
+        "x": 0.5099395249793762,
+        "y": 0.40586529906353963,
+        "source": "mesh_projection"
+       }
+      ]
+     },
+     {
+      "id": "I3",
+      "side": "indoor",
+      "anchor_frame": "f06",
+      "x": 0.409375,
+      "y": 0.13671875,
+      "object_id": 111,
+      "mpcat40": 17,
+      "observations": [
+       {
+        "frame_id": "f06",
+        "x": 0.4093749999999998,
+        "y": 0.1367187499999999,
+        "source": "mesh_projection"
+       },
+       {
+        "frame_id": "f07",
+        "x": 0.6204655368939368,
+        "y": 0.2054289075096254,
+        "source": "mesh_projection"
+       },
+       {
+        "frame_id": "f09",
+        "x": 0.0006223183252213715,
+        "y": 0.0601447087987097,
+        "source": "mesh_projection"
+       }
+      ]
+     },
+     {
+      "id": "I4",
+      "side": "indoor",
+      "anchor_frame": "f05",
+      "x": 0.184375,
+      "y": 0.08984375,
+      "object_id": 108,
+      "mpcat40": 9,
+      "observations": [
+       {
+        "frame_id": "f05",
+        "x": 0.18437500000000012,
+        "y": 0.08984375000000022,
+        "source": "mesh_projection"
+       },
+       {
+        "frame_id": "f06",
+        "x": 0.14665705607627832,
+        "y": 0.18464510962699332,
+        "source": "mesh_projection"
+       }
+      ]
+     },
+     {
+      "id": "E1",
+      "side": "exterior",
+      "anchor_frame": "f12",
+      "x": 0.584375,
+      "y": 0.88671875,
+      "object_id": 9,
+      "mpcat40": 2,
+      "observations": [
+       {
+        "frame_id": "f11",
+        "x": 0.7930845563664106,
+        "y": 0.8141574542309884,
+        "source": "mesh_projection"
+       },
+       {
+        "frame_id": "f12",
+        "x": 0.584375,
+        "y": 0.8867187500000001,
+        "source": "mesh_projection"
+       }
+      ]
+     },
+     {
+      "id": "E2",
+      "side": "exterior",
+      "anchor_frame": "f12",
+      "x": 0.603125,
+      "y": 0.11328125,
+      "object_id": 0,
+      "mpcat40": 9,
+      "observations": [
+       {
+        "frame_id": "f11",
+        "x": 0.826644284490335,
+        "y": 0.21613269955663372,
+        "source": "mesh_projection"
+       },
+       {
+        "frame_id": "f12",
+        "x": 0.6031250000000001,
+        "y": 0.11328125000000011,
+        "source": "mesh_projection"
+       }
+      ]
+     },
+     {
+      "id": "E3",
+      "side": "exterior",
+      "anchor_frame": "f12",
+      "x": 0.740625,
+      "y": 0.77734375,
+      "object_id": 19,
+      "mpcat40": 3,
+      "observations": [
+       {
+        "frame_id": "f11",
+        "x": 0.923252875981133,
+        "y": 0.7315609639298137,
+        "source": "mesh_projection"
+       },
+       {
+        "frame_id": "f12",
+        "x": 0.7406249999999999,
+        "y": 0.77734375,
+        "source": "mesh_projection"
+       }
+      ]
+     },
+     {
+      "id": "E4",
+      "side": "exterior",
+      "anchor_frame": "f07",
+      "x": 0.053125,
+      "y": 0.76171875,
+      "object_id": 11,
+      "mpcat40": 14,
+      "observations": [
+       {
+        "frame_id": "f04",
+        "x": 0.7426409936748497,
+        "y": 0.7850388788800378,
+        "source": "mesh_projection"
+       },
+       {
+        "frame_id": "f07",
+        "x": 0.05312500000000009,
+        "y": 0.76171875,
+        "source": "mesh_projection"
+       }
+      ]
+     }
+    ],
+    "directions": [
+     {
+      "id": "d1",
+      "text": "From directly above the exterior side of the marked boundary opening in image 7, vertically downward. Imagine overhead sunlight or vertically falling rain. Keep the real roof, walls and covers in place. The arrow marks the opening reference, not a ray. This is a hypothetical scenario, not observed weather.",
+      "reference_frame": "f07",
+      "x": 0.309375,
+      "y": 0.76953125
+     },
+     {
+      "id": "d2",
+      "text": "From the exterior side horizontally toward the marked boundary opening in image 7 and into the indoor room (opposite to the walk across the threshold). Imagine sunlight or wind-driven rain arriving sideways along that exterior-to-interior direction. Keep all other walls and covers in place. The arrow marks the opening reference, not a ray. This is a hypothetical scenario, not observed weather.",
+      "reference_frame": "f07",
+      "x": 0.309375,
+      "y": 0.76953125
+     }
+    ],
+    "boundary_boxes": [
+     {
+      "frame_id": "f01",
+      "x0": 0.90625,
+      "y0": 0.078125,
+      "x1": 0.93125,
+      "y1": 1
+     },
+     {
+      "frame_id": "f02",
+      "x0": 0.525,
+      "y0": 0.21875,
+      "x1": 0.7625,
+      "y1": 0.90625
+     }
+    ],
+    "setup_notes": "Collection inputs prepared from frozen RGB/masks/geometry. Directions are proposed hypothetical scenarios, not observed weather or approved research settings. Human scene/target validation and protocol approval remain pending.",
+    "setup_reviewed": false
+   },
+   {
+    "episode_id": "scene_056_wc2JMjhGNzB_O53",
+    "disposition": "include",
+    "exclusion_reason": "",
+    "markers": [
+     {
+      "id": "I1",
+      "side": "indoor",
+      "anchor_frame": "f06",
+      "x": 0.328125,
+      "y": 0.83984375,
+      "object_id": 55,
+      "mpcat40": 2,
+      "observations": [
+       {
+        "frame_id": "f05",
+        "x": 0.7926898272887477,
+        "y": 0.8755205287932565,
+        "source": "mesh_projection"
+       },
+       {
+        "frame_id": "f06",
+        "x": 0.3281250000000001,
+        "y": 0.83984375,
+        "source": "mesh_projection"
+       },
+       {
+        "frame_id": "f07",
+        "x": 0.3084087174776878,
+        "y": 0.76964944175082,
+        "source": "mesh_projection"
+       },
+       {
+        "frame_id": "f08",
+        "x": 0.8169712339843415,
+        "y": 0.715772987257328,
+        "source": "mesh_projection"
+       },
+       {
+        "frame_id": "f09",
+        "x": 0.9177051985757065,
+        "y": 0.6672416638280454,
+        "source": "mesh_projection"
+       }
+      ]
+     },
+     {
+      "id": "I2",
+      "side": "indoor",
+      "anchor_frame": "f04",
+      "x": 0.171875,
+      "y": 0.57421875,
+      "object_id": 59,
+      "mpcat40": 1,
+      "observations": [
+       {
+        "frame_id": "f01",
+        "x": 0.7814366594758264,
+        "y": 0.5283808690236337,
+        "source": "mesh_projection"
+       },
+       {
+        "frame_id": "f02",
+        "x": 0.8942009662070113,
+        "y": 0.5420164355585184,
+        "source": "mesh_projection"
+       },
+       {
+        "frame_id": "f03",
+        "x": 0.3924556046447477,
+        "y": 0.5695670801681023,
+        "source": "mesh_projection"
+       },
+       {
+        "frame_id": "f04",
+        "x": 0.171875,
+        "y": 0.57421875,
+        "source": "mesh_projection"
+       }
+      ]
+     },
+     {
+      "id": "I3",
+      "side": "indoor",
+      "anchor_frame": "f01",
+      "x": 0.484375,
+      "y": 0.04296875,
+      "object_id": 78,
+      "mpcat40": 17,
+      "observations": [
+       {
+        "frame_id": "f01",
+        "x": 0.484375,
+        "y": 0.04296875,
+        "source": "mesh_projection"
+       }
+      ]
+     },
+     {
+      "id": "I4",
+      "side": "indoor",
+      "anchor_frame": "f01",
+      "x": 0.071875,
+      "y": 0.91015625,
+      "object_id": 231,
+      "mpcat40": 4,
+      "observations": [
+       {
+        "frame_id": "f01",
+        "x": 0.07187500000000036,
+        "y": 0.9101562499999993,
+        "source": "mesh_projection"
+       }
+      ]
+     },
+     {
+      "id": "E1",
+      "side": "exterior",
+      "anchor_frame": "f11",
+      "x": 0.884375,
+      "y": 0.85546875,
+      "object_id": 98,
+      "mpcat40": 2,
+      "observations": [
+       {
+        "frame_id": "f11",
+        "x": 0.8843749999999998,
+        "y": 0.85546875,
+        "source": "mesh_projection"
+       }
+      ]
+     },
+     {
+      "id": "E2",
+      "side": "exterior",
+      "anchor_frame": "f10",
+      "x": 0.153125,
+      "y": 0.57421875,
+      "object_id": 95,
+      "mpcat40": 1,
+      "observations": [
+       {
+        "frame_id": "f10",
+        "x": 0.15312500000000023,
+        "y": 0.57421875,
+        "source": "mesh_projection"
+       }
+      ]
+     },
+     {
+      "id": "E3",
+      "side": "exterior",
+      "anchor_frame": "f10",
+      "x": 0.328125,
+      "y": 0.07421875,
+      "object_id": 97,
+      "mpcat40": 17,
+      "observations": [
+       {
+        "frame_id": "f10",
+        "x": 0.3281249999999999,
+        "y": 0.07421875000000011,
+        "source": "mesh_projection"
+       },
+       {
+        "frame_id": "f11",
+        "x": 0.5918172410947419,
+        "y": 0.24413818542882337,
+        "source": "mesh_projection"
+       }
+      ]
+     },
+     {
+      "id": "E4",
+      "side": "exterior",
+      "anchor_frame": "f07",
+      "x": 0.853125,
+      "y": 0.18359375,
+      "object_id": 103,
+      "mpcat40": 4,
+      "observations": [
+       {
+        "frame_id": "f07",
+        "x": 0.8531250000000007,
+        "y": 0.18359375000000022,
+        "source": "mesh_projection"
+       },
+       {
+        "frame_id": "f08",
+        "x": 0.9367644084675918,
+        "y": 0.29610290708653175,
+        "source": "mesh_projection"
+       },
+       {
+        "frame_id": "f09",
+        "x": 0.9564272803754745,
+        "y": 0.3809176294143517,
+        "source": "mesh_projection"
+       }
+      ]
+     }
+    ],
+    "directions": [
+     {
+      "id": "d1",
+      "text": "From directly above the exterior side of the marked boundary opening in image 2, vertically downward. Imagine overhead sunlight or vertically falling rain. Keep the real roof, walls and covers in place. The arrow marks the opening reference, not a ray. This is a hypothetical scenario, not observed weather.",
+      "reference_frame": "f02",
+      "x": 0.365625,
+      "y": 0.84765625
+     },
+     {
+      "id": "d2",
+      "text": "From the exterior side horizontally toward the marked boundary opening in image 2 and into the indoor room (opposite to the walk across the threshold). Imagine sunlight or wind-driven rain arriving sideways along that exterior-to-interior direction. Keep all other walls and covers in place. The arrow marks the opening reference, not a ray. This is a hypothetical scenario, not observed weather.",
+      "reference_frame": "f02",
+      "x": 0.365625,
+      "y": 0.84765625
+     }
+    ],
+    "boundary_boxes": [
+     {
+      "frame_id": "f01",
+      "x0": 0.3125,
+      "y0": 0.3046875,
+      "x1": 0.49375,
+      "y1": 0.875
+     },
+     {
+      "frame_id": "f02",
+      "x0": 0.2375,
+      "y0": 0.2265625,
+      "x1": 0.49375,
+      "y1": 1
+     }
+    ],
+    "setup_notes": "Collection inputs prepared from frozen RGB/masks/geometry. Directions are proposed hypothetical scenarios, not observed weather or approved research settings. Human scene/target validation and protocol approval remain pending.",
+    "setup_reviewed": false
+   },
+   {
+    "episode_id": "scene_024_Uxmj2M2itWa_O12",
+    "disposition": "include",
+    "exclusion_reason": "",
+    "markers": [
+     {
+      "id": "I1",
+      "side": "indoor",
+      "anchor_frame": "f01",
+      "x": 0.234375,
+      "y": 0.86328125,
+      "object_id": 14,
+      "mpcat40": 2,
+      "observations": [
+       {
+        "frame_id": "f01",
+        "x": 0.23437500000000017,
+        "y": 0.86328125,
+        "source": "mesh_projection"
+       },
+       {
+        "frame_id": "f10",
+        "x": 0.5616492849585579,
+        "y": 0.8798684518792075,
+        "source": "mesh_projection"
+       }
+      ]
+     },
+     {
+      "id": "I2",
+      "side": "indoor",
+      "anchor_frame": "f03",
+      "x": 0.678125,
+      "y": 0.59765625,
+      "object_id": 0,
+      "mpcat40": 1,
+      "observations": [
+       {
+        "frame_id": "f03",
+        "x": 0.678125,
+        "y": 0.5976562499999999,
+        "source": "mesh_projection"
+       },
+       {
+        "frame_id": "f12",
+        "x": 0.9186432677373265,
+        "y": 0.5036119764549754,
+        "source": "mesh_projection"
+       }
+      ]
+     },
+     {
+      "id": "I3",
+      "side": "indoor",
+      "anchor_frame": "f05",
+      "x": 0.296875,
+      "y": 0.03515625,
+      "object_id": 1,
+      "mpcat40": 17,
+      "observations": [
+       {
+        "frame_id": "f05",
+        "x": 0.2968749999999999,
+        "y": 0.03515624999999989,
+        "source": "mesh_projection"
+       }
+      ]
+     },
+     {
+      "id": "I4",
+      "side": "indoor",
+      "anchor_frame": "f02",
+      "x": 0.746875,
+      "y": 0.58984375,
+      "object_id": 5,
+      "mpcat40": 4,
+      "observations": [
+       {
+        "frame_id": "f01",
+        "x": 0.4370480561766959,
+        "y": 0.2881626785133966,
+        "source": "mesh_projection"
+       },
+       {
+        "frame_id": "f02",
+        "x": 0.7468749999999996,
+        "y": 0.5898437499999998,
+        "source": "mesh_projection"
+       }
+      ]
+     },
+     {
+      "id": "E1",
+      "side": "exterior",
+      "anchor_frame": "f12",
+      "x": 0.634375,
+      "y": 0.97265625,
+      "object_id": 65,
+      "mpcat40": 2,
+      "observations": [
+       {
+        "frame_id": "f04",
+        "x": 0.6513890382334868,
+        "y": 0.8943049305367439,
+        "source": "mesh_projection"
+       },
+       {
+        "frame_id": "f12",
+        "x": 0.6343750000000001,
+        "y": 0.97265625,
+        "source": "mesh_projection"
+       }
+      ]
+     },
+     {
+      "id": "E2",
+      "side": "exterior",
+      "anchor_frame": "f08",
+      "x": 0.309375,
+      "y": 0.79296875,
+      "object_id": 63,
+      "mpcat40": 1,
+      "observations": [
+       {
+        "frame_id": "f08",
+        "x": 0.309375,
+        "y": 0.79296875,
+        "source": "mesh_projection"
+       },
+       {
+        "frame_id": "f09",
+        "x": 0.6102522370593455,
+        "y": 0.8563848919685171,
+        "source": "mesh_projection"
+       }
+      ]
+     },
+     {
+      "id": "E3",
+      "side": "exterior",
+      "anchor_frame": "f12",
+      "x": 0.184375,
+      "y": 0.08984375,
+      "object_id": 59,
+      "mpcat40": 17,
+      "observations": [
+       {
+        "frame_id": "f11",
+        "x": 0.39191432992930647,
+        "y": 0.04486911116434,
+        "source": "mesh_projection"
+       },
+       {
+        "frame_id": "f12",
+        "x": 0.1843749999999999,
+        "y": 0.08984375,
+        "source": "mesh_projection"
+       }
+      ]
+     },
+     {
+      "id": "E4",
+      "side": "exterior",
+      "anchor_frame": "f12",
+      "x": 0.134375,
+      "y": 0.80078125,
+      "object_id": 61,
+      "mpcat40": 16,
+      "observations": [
+       {
+        "frame_id": "f04",
+        "x": 0.6569323652293134,
+        "y": 0.6769857060926826,
+        "source": "mesh_projection"
+       },
+       {
+        "frame_id": "f11",
+        "x": 0.18767310493218373,
+        "y": 0.824394669820244,
+        "source": "mesh_projection"
+       },
+       {
+        "frame_id": "f12",
+        "x": 0.13437499999999986,
+        "y": 0.80078125,
+        "source": "mesh_projection"
+       }
+      ]
+     }
+    ],
+    "directions": [
+     {
+      "id": "d1",
+      "text": "From directly above the exterior side of the marked boundary opening in image 3, vertically downward. Imagine overhead sunlight or vertically falling rain. Keep the real roof, walls and covers in place. The arrow marks the opening reference, not a ray. This is a hypothetical scenario, not observed weather.",
+      "reference_frame": "f03",
+      "x": 0.321875,
+      "y": 0.49609375
+     },
+     {
+      "id": "d2",
+      "text": "From the exterior side horizontally toward the marked boundary opening in image 3 and into the indoor room (opposite to the walk across the threshold). Imagine sunlight or wind-driven rain arriving sideways along that exterior-to-interior direction. Keep all other walls and covers in place. The arrow marks the opening reference, not a ray. This is a hypothetical scenario, not observed weather.",
+      "reference_frame": "f03",
+      "x": 0.321875,
+      "y": 0.49609375
+     }
+    ],
+    "boundary_boxes": [
+     {
+      "frame_id": "f01",
+      "x0": 0.3,
+      "y0": 0.28125,
+      "x1": 0.34375,
+      "y1": 0.7734375
+     },
+     {
+      "frame_id": "f02",
+      "x0": 0.30625,
+      "y0": 0.3203125,
+      "x1": 0.36875,
+      "y1": 0.984375
+     }
+    ],
+    "setup_notes": "Collection inputs prepared from frozen RGB/masks/geometry. Directions are proposed hypothetical scenarios, not observed weather or approved research settings. Human scene/target validation and protocol approval remain pending.",
+    "setup_reviewed": false
+   },
+   {
+    "episode_id": "scene_031_ac26ZMwG7aT_O449",
+    "disposition": "include",
+    "exclusion_reason": "",
+    "markers": [
+     {
+      "id": "I1",
+      "side": "indoor",
+      "anchor_frame": "f03",
+      "x": 0.534375,
+      "y": 0.80859375,
+      "object_id": 466,
+      "mpcat40": 2,
+      "observations": [
+       {
+        "frame_id": "f03",
+        "x": 0.5343749999999999,
+        "y": 0.80859375,
+        "source": "mesh_projection"
+       }
+      ]
+     },
+     {
+      "id": "I2",
+      "side": "indoor",
+      "anchor_frame": "f02",
+      "x": 0.459375,
+      "y": 0.76953125,
+      "object_id": 391,
+      "mpcat40": 1,
+      "observations": [
+       {
+        "frame_id": "f02",
+        "x": 0.459375,
+        "y": 0.76953125,
+        "source": "mesh_projection"
+       }
+      ]
+     },
+     {
+      "id": "I3",
+      "side": "indoor",
+      "anchor_frame": "f02",
+      "x": 0.390625,
+      "y": 0.18359375,
+      "object_id": 434,
+      "mpcat40": 17,
+      "observations": [
+       {
+        "frame_id": "f02",
+        "x": 0.3906250000000001,
+        "y": 0.18359375,
+        "source": "mesh_projection"
+       },
+       {
+        "frame_id": "f03",
+        "x": 0.317819642105201,
+        "y": 0.007032693969207582,
+        "source": "mesh_projection"
+       }
+      ]
+     },
+     {
+      "id": "I4",
+      "side": "indoor",
+      "anchor_frame": "f04",
+      "x": 0.940625,
+      "y": 0.62109375,
+      "object_id": 390,
+      "mpcat40": 9,
+      "observations": [
+       {
+        "frame_id": "f02",
+        "x": 0.8145408773669643,
+        "y": 0.5627675428232275,
+        "source": "mesh_projection"
+       },
+       {
+        "frame_id": "f04",
+        "x": 0.9406250000000002,
+        "y": 0.6210937499999999,
+        "source": "mesh_projection"
+       },
+       {
+        "frame_id": "f09",
+        "x": 0.5359685745348651,
+        "y": 0.6063643142981914,
+        "source": "mesh_projection"
+       },
+       {
+        "frame_id": "f10",
+        "x": 0.51190947902892,
+        "y": 0.5678808250165932,
+        "source": "mesh_projection"
+       }
+      ]
+     },
+     {
+      "id": "E1",
+      "side": "exterior",
+      "anchor_frame": "f11",
+      "x": 0.659375,
+      "y": 0.87890625,
+      "object_id": 399,
+      "mpcat40": 2,
+      "observations": [
+       {
+        "frame_id": "f11",
+        "x": 0.6593749999999997,
+        "y": 0.8789062499999998,
+        "source": "mesh_projection"
+       }
+      ]
+     },
+     {
+      "id": "E2",
+      "side": "exterior",
+      "anchor_frame": "f08",
+      "x": 0.446875,
+      "y": 0.53515625,
+      "object_id": 415,
+      "mpcat40": 1,
+      "observations": [
+       {
+        "frame_id": "f07",
+        "x": 0.4113272708791513,
+        "y": 0.5342372305009901,
+        "source": "mesh_projection"
+       },
+       {
+        "frame_id": "f08",
+        "x": 0.4468749999999999,
+        "y": 0.53515625,
+        "source": "mesh_projection"
+       }
+      ]
+     },
+     {
+      "id": "E3",
+      "side": "exterior",
+      "anchor_frame": "f08",
+      "x": 0.340625,
+      "y": 0.13671875,
+      "object_id": 400,
+      "mpcat40": 17,
+      "observations": [
+       {
+        "frame_id": "f07",
+        "x": 0.30314972899358494,
+        "y": 0.19497317078483833,
+        "source": "mesh_projection"
+       },
+       {
+        "frame_id": "f08",
+        "x": 0.34062499999999984,
+        "y": 0.1367187499999999,
+        "source": "mesh_projection"
+       }
+      ]
+     },
+     {
+      "id": "E4",
+      "side": "exterior",
+      "anchor_frame": "f07",
+      "x": 0.871875,
+      "y": 0.80859375,
+      "object_id": 457,
+      "mpcat40": 9,
+      "observations": [
+       {
+        "frame_id": "f02",
+        "x": 0.6571457981622063,
+        "y": 0.5745745049954016,
+        "source": "mesh_projection"
+       },
+       {
+        "frame_id": "f03",
+        "x": 0.7366635242104819,
+        "y": 0.6455990293939996,
+        "source": "mesh_projection"
+       },
+       {
+        "frame_id": "f04",
+        "x": 0.22422631145180366,
+        "y": 0.6398631478530798,
+        "source": "mesh_projection"
+       },
+       {
+        "frame_id": "f07",
+        "x": 0.8718749999999996,
+        "y": 0.8085937499999998,
+        "source": "mesh_projection"
+       },
+       {
+        "frame_id": "f10",
+        "x": 0.8874488526795584,
+        "y": 0.6007080083342139,
+        "source": "mesh_projection"
+       },
+       {
+        "frame_id": "f11",
+        "x": 0.3870829840834018,
+        "y": 0.6346341257026877,
+        "source": "mesh_projection"
+       },
+       {
+        "frame_id": "f12",
+        "x": 0.4470080825904449,
+        "y": 0.5947382784688668,
+        "source": "mesh_projection"
+       }
+      ]
+     }
+    ],
+    "directions": [
+     {
+      "id": "d1",
+      "text": "From directly above the exterior side of the marked boundary opening in image 4, vertically downward. Imagine overhead sunlight or vertically falling rain. Keep the real roof, walls and covers in place. The arrow marks the opening reference, not a ray. This is a hypothetical scenario, not observed weather.",
+      "reference_frame": "f04",
+      "x": 0.009375,
+      "y": 0.89453125
+     },
+     {
+      "id": "d2",
+      "text": "From the exterior side horizontally toward the marked boundary opening in image 4 and into the indoor room (opposite to the walk across the threshold). Imagine sunlight or wind-driven rain arriving sideways along that exterior-to-interior direction. Keep all other walls and covers in place. The arrow marks the opening reference, not a ray. This is a hypothetical scenario, not observed weather.",
+      "reference_frame": "f04",
+      "x": 0.009375,
+      "y": 0.89453125
+     }
+    ],
+    "boundary_boxes": [
+     {
+      "frame_id": "f03",
+      "x0": 0.6,
+      "y0": 0.3359375,
+      "x1": 0.65625,
+      "y1": 0.8671875
+     },
+     {
+      "frame_id": "f04",
+      "x0": 0,
+      "y0": 0.296875,
+      "x1": 0.1375,
+      "y1": 0.9609375
+     }
+    ],
+    "setup_notes": "Collection inputs prepared from frozen RGB/masks/geometry. Directions are proposed hypothetical scenarios, not observed weather or approved research settings. Human scene/target validation and protocol approval remain pending.",
+    "setup_reviewed": false
+   },
+   {
+    "episode_id": "scene_041_qoiz87JEwZ2_O68",
+    "disposition": "include",
+    "exclusion_reason": "",
+    "markers": [
+     {
+      "id": "I1",
+      "side": "indoor",
+      "anchor_frame": "f02",
+      "x": 0.603125,
+      "y": 0.50390625,
+      "object_id": 61,
+      "mpcat40": 1,
+      "observations": [
+       {
+        "frame_id": "f01",
+        "x": 0.647937858084783,
+        "y": 0.49925919099618266,
+        "source": "mesh_projection"
+       },
+       {
+        "frame_id": "f02",
+        "x": 0.6031249999999994,
+        "y": 0.50390625,
+        "source": "mesh_projection"
+       },
+       {
+        "frame_id": "f03",
+        "x": 0.10126966264749697,
+        "y": 0.49897805466679557,
+        "source": "mesh_projection"
+       },
+       {
+        "frame_id": "f10",
+        "x": 0.9054650005999146,
+        "y": 0.48606816150813126,
+        "source": "mesh_projection"
+       }
+      ]
+     },
+     {
+      "id": "I2",
+      "side": "indoor",
+      "anchor_frame": "f05",
+      "x": 0.334375,
+      "y": 0.09765625,
+      "object_id": 67,
+      "mpcat40": 17,
+      "observations": [
+       {
+        "frame_id": "f05",
+        "x": 0.3343749999999996,
+        "y": 0.09765624999999978,
+        "source": "mesh_projection"
+       }
+      ]
+     },
+     {
+      "id": "I3",
+      "side": "indoor",
+      "anchor_frame": "f04",
+      "x": 0.115625,
+      "y": 0.90234375,
+      "object_id": 55,
+      "mpcat40": 4,
+      "observations": [
+       {
+        "frame_id": "f03",
+        "x": 0.3846968090876464,
+        "y": 0.7935414949282762,
+        "source": "mesh_projection"
+       },
+       {
+        "frame_id": "f04",
+        "x": 0.11562500000000035,
+        "y": 0.9023437499999999,
+        "source": "mesh_projection"
+       }
+      ]
+     },
+     {
+      "id": "I4",
+      "side": "indoor",
+      "anchor_frame": "f01",
+      "x": 0.040625,
+      "y": 0.95703125,
+      "object_id": 56,
+      "mpcat40": 4,
+      "observations": [
+       {
+        "frame_id": "f01",
+        "x": 0.040625000000000175,
+        "y": 0.9570312500000002,
+        "source": "mesh_projection"
+       }
+      ]
+     },
+     {
+      "id": "E1",
+      "side": "exterior",
+      "anchor_frame": "f12",
+      "x": 0.471875,
+      "y": 0.85546875,
+      "object_id": 43,
+      "mpcat40": 2,
+      "observations": [
+       {
+        "frame_id": "f11",
+        "x": 0.7360661927697618,
+        "y": 0.7237571193630044,
+        "source": "mesh_projection"
+       },
+       {
+        "frame_id": "f12",
+        "x": 0.47187499999999993,
+        "y": 0.85546875,
+        "source": "mesh_projection"
+       }
+      ]
+     },
+     {
+      "id": "E2",
+      "side": "exterior",
+      "anchor_frame": "f08",
+      "x": 0.884375,
+      "y": 0.19921875,
+      "object_id": 9,
+      "mpcat40": 1,
+      "observations": [
+       {
+        "frame_id": "f08",
+        "x": 0.884375,
+        "y": 0.1992187500000001,
+        "source": "mesh_projection"
+       },
+       {
+        "frame_id": "f11",
+        "x": 0.6248081818523841,
+        "y": 0.3094645132776537,
+        "source": "mesh_projection"
+       },
+       {
+        "frame_id": "f12",
+        "x": 0.22720483178813863,
+        "y": 0.1413479948657268,
+        "source": "mesh_projection"
+       }
+      ]
+     },
+     {
+      "id": "E3",
+      "side": "exterior",
+      "anchor_frame": "f07",
+      "x": 0.278125,
+      "y": 0.31640625,
+      "object_id": 1,
+      "mpcat40": 17,
+      "observations": [
+       {
+        "frame_id": "f06",
+        "x": 0.961318322323066,
+        "y": 0.3967710590270045,
+        "source": "mesh_projection"
+       },
+       {
+        "frame_id": "f07",
+        "x": 0.2781250000000003,
+        "y": 0.31640625000000044,
+        "source": "mesh_projection"
+       },
+       {
+        "frame_id": "f11",
+        "x": 0.7900869121767726,
+        "y": 0.07856179877065417,
+        "source": "mesh_projection"
+       }
+      ]
+     },
+     {
+      "id": "E4",
+      "side": "exterior",
+      "anchor_frame": "f11",
+      "x": 0.040625,
+      "y": 0.28515625,
+      "object_id": 31,
+      "mpcat40": 9,
+      "observations": [
+       {
+        "frame_id": "f08",
+        "x": 0.23972521682127973,
+        "y": 0.3899296469717445,
+        "source": "mesh_projection"
+       },
+       {
+        "frame_id": "f09",
+        "x": 0.15361553248714488,
+        "y": 0.34940751025540506,
+        "source": "mesh_projection"
+       },
+       {
+        "frame_id": "f11",
+        "x": 0.04062499999999991,
+        "y": 0.28515625,
+        "source": "mesh_projection"
+       }
+      ]
+     }
+    ],
+    "directions": [
+     {
+      "id": "d1",
+      "text": "From directly above the exterior side of the marked boundary opening in image 4, vertically downward. Imagine overhead sunlight or vertically falling rain. Keep the real roof, walls and covers in place. The arrow marks the opening reference, not a ray. This is a hypothetical scenario, not observed weather.",
+      "reference_frame": "f04",
+      "x": 0.384375,
+      "y": 0.85546875
+     },
+     {
+      "id": "d2",
+      "text": "From the exterior side horizontally toward the marked boundary opening in image 4 and into the indoor room (opposite to the walk across the threshold). Imagine sunlight or wind-driven rain arriving sideways along that exterior-to-interior direction. Keep all other walls and covers in place. The arrow marks the opening reference, not a ray. This is a hypothetical scenario, not observed weather.",
+      "reference_frame": "f04",
+      "x": 0.384375,
+      "y": 0.85546875
+     }
+    ],
+    "boundary_boxes": [
+     {
+      "frame_id": "f03",
+      "x0": 0.4125,
+      "y0": 0.0078125,
+      "x1": 1,
+      "y1": 1
+     },
+     {
+      "frame_id": "f04",
+      "x0": 0.14375,
+      "y0": 0,
+      "x1": 1,
+      "y1": 1
+     }
+    ],
+    "setup_notes": "Collection inputs prepared from frozen RGB/masks/geometry. Directions are proposed hypothetical scenarios, not observed weather or approved research settings. Human scene/target validation and protocol approval remain pending.",
+    "setup_reviewed": false
+   },
+   {
+    "episode_id": "scene_040_q9vSo1VnCiC_O234",
+    "disposition": "include",
+    "exclusion_reason": "",
+    "markers": [
+     {
+      "id": "I1",
+      "side": "indoor",
+      "anchor_frame": "f03",
+      "x": 0.271875,
+      "y": 0.88671875,
+      "object_id": 244,
+      "mpcat40": 2,
+      "observations": [
+       {
+        "frame_id": "f01",
+        "x": 0.0873184593869456,
+        "y": 0.9399494130027153,
+        "source": "mesh_projection"
+       },
+       {
+        "frame_id": "f03",
+        "x": 0.271875,
+        "y": 0.88671875,
+        "source": "mesh_projection"
+       }
+      ]
+     },
+     {
+      "id": "I2",
+      "side": "indoor",
+      "anchor_frame": "f04",
+      "x": 0.915625,
+      "y": 0.17578125,
+      "object_id": 230,
+      "mpcat40": 1,
+      "observations": [
+       {
+        "frame_id": "f01",
+        "x": 0.8029801298217862,
+        "y": 0.24890900475491018,
+        "source": "mesh_projection"
+       },
+       {
+        "frame_id": "f03",
+        "x": 0.891957059580454,
+        "y": 0.26739295930960616,
+        "source": "mesh_projection"
+       },
+       {
+        "frame_id": "f04",
+        "x": 0.9156250000000004,
+        "y": 0.17578125,
+        "source": "mesh_projection"
+       }
+      ]
+     },
+     {
+      "id": "I3",
+      "side": "indoor",
+      "anchor_frame": "f02",
+      "x": 0.115625,
+      "y": 0.14453125,
+      "object_id": 226,
+      "mpcat40": 17,
+      "observations": [
+       {
+        "frame_id": "f02",
+        "x": 0.11562499999999991,
+        "y": 0.14453125,
+        "source": "mesh_projection"
+       },
+       {
+        "frame_id": "f03",
+        "x": 0.13894314214334197,
+        "y": 0.08256748920321866,
+        "source": "mesh_projection"
+       }
+      ]
+     },
+     {
+      "id": "I4",
+      "side": "indoor",
+      "anchor_frame": "f06",
+      "x": 0.853125,
+      "y": 0.92578125,
+      "object_id": 237,
+      "mpcat40": 1,
+      "observations": [
+       {
+        "frame_id": "f06",
+        "x": 0.8531249999999998,
+        "y": 0.92578125,
+        "source": "mesh_projection"
+       }
+      ]
+     },
+     {
+      "id": "E1",
+      "side": "exterior",
+      "anchor_frame": "f12",
+      "x": 0.771875,
+      "y": 0.91796875,
+      "object_id": 205,
+      "mpcat40": 2,
+      "observations": [
+       {
+        "frame_id": "f06",
+        "x": 0.5270264602571927,
+        "y": 0.86416281563773,
+        "source": "mesh_projection"
+       },
+       {
+        "frame_id": "f12",
+        "x": 0.7718750000000003,
+        "y": 0.9179687499999999,
+        "source": "mesh_projection"
+       }
+      ]
+     },
+     {
+      "id": "E2",
+      "side": "exterior",
+      "anchor_frame": "f09",
+      "x": 0.321875,
+      "y": 0.41796875,
+      "object_id": 208,
+      "mpcat40": 1,
+      "observations": [
+       {
+        "frame_id": "f03",
+        "x": 0.4669050104743566,
+        "y": 0.4919454778051906,
+        "source": "mesh_projection"
+       },
+       {
+        "frame_id": "f05",
+        "x": 0.32968939933137087,
+        "y": 0.4794016511695989,
+        "source": "mesh_projection"
+       },
+       {
+        "frame_id": "f06",
+        "x": 0.19622316731263983,
+        "y": 0.4688421373171072,
+        "source": "mesh_projection"
+       },
+       {
+        "frame_id": "f07",
+        "x": 0.21536642488842497,
+        "y": 0.464656250533669,
+        "source": "mesh_projection"
+       },
+       {
+        "frame_id": "f08",
+        "x": 0.20140309320080566,
+        "y": 0.44497303084566575,
+        "source": "mesh_projection"
+       },
+       {
+        "frame_id": "f09",
+        "x": 0.3218749999999999,
+        "y": 0.41796875,
+        "source": "mesh_projection"
+       },
+       {
+        "frame_id": "f11",
+        "x": 0.017727208856845422,
+        "y": 0.367119175763555,
+        "source": "mesh_projection"
+       },
+       {
+        "frame_id": "f12",
+        "x": 0.11134843084756625,
+        "y": 0.41738079091073343,
+        "source": "mesh_projection"
+       }
+      ]
+     },
+     {
+      "id": "E3",
+      "side": "exterior",
+      "anchor_frame": "f07",
+      "x": 0.515625,
+      "y": 0.12890625,
+      "object_id": 203,
+      "mpcat40": 17,
+      "observations": [
+       {
+        "frame_id": "f07",
+        "x": 0.515625,
+        "y": 0.1289062499999999,
+        "source": "mesh_projection"
+       }
+      ]
+     },
+     {
+      "id": "E4",
+      "side": "exterior",
+      "anchor_frame": "f07",
+      "x": 0.921875,
+      "y": 0.15234375,
+      "object_id": 207,
+      "mpcat40": 4,
+      "observations": [
+       {
+        "frame_id": "f07",
+        "x": 0.921875,
+        "y": 0.15234375,
+        "source": "mesh_projection"
+       }
+      ]
+     }
+    ],
+    "directions": [
+     {
+      "id": "d1",
+      "text": "From directly above the exterior side of the marked boundary opening in image 6, vertically downward. Imagine overhead sunlight or vertically falling rain. Keep the real roof, walls and covers in place. The arrow marks the opening reference, not a ray. This is a hypothetical scenario, not observed weather.",
+      "reference_frame": "f06",
+      "x": 0.665625,
+      "y": 0.08203125
+     },
+     {
+      "id": "d2",
+      "text": "From the exterior side horizontally toward the marked boundary opening in image 6 and into the indoor room (opposite to the walk across the threshold). Imagine sunlight or wind-driven rain arriving sideways along that exterior-to-interior direction. Keep all other walls and covers in place. The arrow marks the opening reference, not a ray. This is a hypothetical scenario, not observed weather.",
+      "reference_frame": "f06",
+      "x": 0.665625,
+      "y": 0.08203125
+     }
+    ],
+    "boundary_boxes": [
+     {
+      "frame_id": "f01",
+      "x0": 0,
+      "y0": 0.2890625,
+      "x1": 0.55,
+      "y1": 0.71875
+     },
+     {
+      "frame_id": "f02",
+      "x0": 0,
+      "y0": 0.3359375,
+      "x1": 0.85,
+      "y1": 0.8046875
+     }
+    ],
+    "setup_notes": "Collection inputs prepared from frozen RGB/masks/geometry. Directions are proposed hypothetical scenarios, not observed weather or approved research settings. Human scene/target validation and protocol approval remain pending.",
+    "setup_reviewed": false
+   },
+   {
+    "episode_id": "scene_043_rPc6DW4iMge_O220",
+    "disposition": "include",
+    "exclusion_reason": "",
+    "markers": [
+     {
+      "id": "I1",
+      "side": "indoor",
+      "anchor_frame": "f01",
+      "x": 0.165625,
+      "y": 0.26953125,
+      "object_id": 217,
+      "mpcat40": 1,
+      "observations": [
+       {
+        "frame_id": "f01",
+        "x": 0.1656249999999999,
+        "y": 0.2695312499999998,
+        "source": "mesh_projection"
+       }
+      ]
+     },
+     {
+      "id": "I2",
+      "side": "indoor",
+      "anchor_frame": "f02",
+      "x": 0.903125,
+      "y": 0.12109375,
+      "object_id": 215,
+      "mpcat40": 17,
+      "observations": [
+       {
+        "frame_id": "f02",
+        "x": 0.903125,
+        "y": 0.12109375,
+        "source": "mesh_projection"
+       },
+       {
+        "frame_id": "f06",
+        "x": 0.4277695566669191,
+        "y": 0.0098252234186339,
+        "source": "mesh_projection"
+       }
+      ]
+     },
+     {
+      "id": "I3",
+      "side": "indoor",
+      "anchor_frame": "f05",
+      "x": 0.509375,
+      "y": 0.86328125,
+      "object_id": 218,
+      "mpcat40": 12,
+      "observations": [
+       {
+        "frame_id": "f02",
+        "x": 0.9517531711609477,
+        "y": 0.7090374462663402,
+        "source": "mesh_projection"
+       },
+       {
+        "frame_id": "f05",
+        "x": 0.509375,
+        "y": 0.86328125,
+        "source": "mesh_projection"
+       },
+       {
+        "frame_id": "f06",
+        "x": 0.672127111178015,
+        "y": 0.7676025239622879,
+        "source": "mesh_projection"
+       }
+      ]
+     },
+     {
+      "id": "I4",
+      "side": "indoor",
+      "anchor_frame": "f01",
+      "x": 0.115625,
+      "y": 0.73828125,
+      "object_id": 216,
+      "mpcat40": 40,
+      "observations": [
+       {
+        "frame_id": "f01",
+        "x": 0.1156249999999995,
+        "y": 0.7382812499999998,
+        "source": "mesh_projection"
+       }
+      ]
+     },
+     {
+      "id": "E1",
+      "side": "exterior",
+      "anchor_frame": "f12",
+      "x": 0.853125,
+      "y": 0.81640625,
+      "object_id": 199,
+      "mpcat40": 1,
+      "observations": [
+       {
+        "frame_id": "f11",
+        "x": 0.5435590683736591,
+        "y": 0.7806821107742486,
+        "source": "mesh_projection"
+       },
+       {
+        "frame_id": "f12",
+        "x": 0.8531250000000004,
+        "y": 0.81640625,
+        "source": "mesh_projection"
+       }
+      ]
+     },
+     {
+      "id": "E2",
+      "side": "exterior",
+      "anchor_frame": "f10",
+      "x": 0.584375,
+      "y": 0.20703125,
+      "object_id": 200,
+      "mpcat40": 17,
+      "observations": [
+       {
+        "frame_id": "f10",
+        "x": 0.5843750000000001,
+        "y": 0.20703125,
+        "source": "mesh_projection"
+       }
+      ]
+     },
+     {
+      "id": "E3",
+      "side": "exterior",
+      "anchor_frame": "f12",
+      "x": 0.090625,
+      "y": 0.76953125,
+      "object_id": 201,
+      "mpcat40": 24,
+      "observations": [
+       {
+        "frame_id": "f12",
+        "x": 0.09062499999999947,
+        "y": 0.7695312499999999,
+        "source": "mesh_projection"
+       }
+      ]
+     },
+     {
+      "id": "E4",
+      "side": "exterior",
+      "anchor_frame": "f10",
+      "x": 0.928125,
+      "y": 0.47265625,
+      "object_id": 203,
+      "mpcat40": 17,
+      "observations": [
+       {
+        "frame_id": "f10",
+        "x": 0.928125,
+        "y": 0.4726562499999999,
+        "source": "mesh_projection"
+       }
+      ]
+     }
+    ],
+    "directions": [
+     {
+      "id": "d1",
+      "text": "From directly above the exterior side of the marked boundary opening in image 8, vertically downward. Imagine overhead sunlight or vertically falling rain. Keep the real roof, walls and covers in place. The arrow marks the opening reference, not a ray. This is a hypothetical scenario, not observed weather.",
+      "reference_frame": "f08",
+      "x": 0.728125,
+      "y": 0.37109375
+     },
+     {
+      "id": "d2",
+      "text": "From the exterior side horizontally toward the marked boundary opening in image 8 and into the indoor room (opposite to the walk across the threshold). Imagine sunlight or wind-driven rain arriving sideways along that exterior-to-interior direction. Keep all other walls and covers in place. The arrow marks the opening reference, not a ray. This is a hypothetical scenario, not observed weather.",
+      "reference_frame": "f08",
+      "x": 0.728125,
+      "y": 0.37109375
+     }
+    ],
+    "boundary_boxes": [
+     {
+      "frame_id": "f05",
+      "x0": 0.625,
+      "y0": 0,
+      "x1": 1,
+      "y1": 1
+     },
+     {
+      "frame_id": "f06",
+      "x0": 0.71875,
+      "y0": 0,
+      "x1": 0.91875,
+      "y1": 1
+     }
+    ],
+    "setup_notes": "Collection inputs prepared from frozen RGB/masks/geometry. Directions are proposed hypothetical scenarios, not observed weather or approved research settings. Human scene/target validation and protocol approval remain pending.",
+    "setup_reviewed": false
+   }
+  ]
+ },
+ "settings": {
+  "version": "blockmind_l2_collection_v1",
+  "hierarchy_sha256": "f8ec1e5791f7cbc5820ef69f7954e93b57ee4ee255e7329fa2e0e31c1b457bbb",
+  "hierarchy_reviewed": false,
+  "hierarchy_reviewer": "",
+  "protocol_reviewed": false,
+  "protocol_reviewer": "",
+  "protocol_notes": "",
+  "vhc_allowed_pairs_status": "not_supplied",
+  "collection_mode": "provisional",
+  "points_per_side": 4
+ },
+ "audits": {
+  "scene_002_1LXtFkjw3qL_O107": {
+   "trajectory": {
+    "selected": false,
+    "valid": null,
+    "notes": ""
+   },
+   "glass": {
+    "selected": false,
+    "pane_present": null,
+    "phantom_geometry": null,
+    "separate_leaf": null,
+    "evidence_frames": [],
+    "notes": ""
+   }
+  },
+  "scene_053_vyrNrziPKCB_O87": {
+   "trajectory": {
+    "selected": false,
+    "valid": null,
+    "notes": ""
+   },
+   "glass": {
+    "selected": false,
+    "pane_present": null,
+    "phantom_geometry": null,
+    "separate_leaf": null,
+    "evidence_frames": [],
+    "notes": ""
+   }
+  },
+  "scene_003_1LXtFkjw3qL_O265": {
+   "trajectory": {
+    "selected": false,
+    "valid": null,
+    "notes": ""
+   },
+   "glass": {
+    "selected": false,
+    "pane_present": null,
+    "phantom_geometry": null,
+    "separate_leaf": null,
+    "evidence_frames": [],
+    "notes": ""
+   }
+  },
+  "scene_019_HxpKQynjfin_O103": {
+   "trajectory": {
+    "selected": false,
+    "valid": null,
+    "notes": ""
+   },
+   "glass": {
+    "selected": false,
+    "pane_present": null,
+    "phantom_geometry": null,
+    "separate_leaf": null,
+    "evidence_frames": [],
+    "notes": ""
+   }
+  },
+  "scene_037_p5wJjkQkbXX_O570": {
+   "trajectory": {
+    "selected": false,
+    "valid": null,
+    "notes": ""
+   },
+   "glass": {
+    "selected": false,
+    "pane_present": null,
+    "phantom_geometry": null,
+    "separate_leaf": null,
+    "evidence_frames": [],
+    "notes": ""
+   }
+  },
+  "scene_023_SN83YJsR3w2_O1134": {
+   "trajectory": {
+    "selected": false,
+    "valid": null,
+    "notes": ""
+   },
+   "glass": {
+    "selected": false,
+    "pane_present": null,
+    "phantom_geometry": null,
+    "separate_leaf": null,
+    "evidence_frames": [],
+    "notes": ""
+   }
+  },
+  "scene_028_Vvot9Ly1tCj_O599": {
+   "trajectory": {
+    "selected": false,
+    "valid": null,
+    "notes": ""
+   },
+   "glass": {
+    "selected": false,
+    "pane_present": null,
+    "phantom_geometry": null,
+    "separate_leaf": null,
+    "evidence_frames": [],
+    "notes": ""
+   }
+  },
+  "scene_006_2azQ1b91cZZ_O91": {
+   "trajectory": {
+    "selected": false,
+    "valid": null,
+    "notes": ""
+   },
+   "glass": {
+    "selected": false,
+    "pane_present": null,
+    "phantom_geometry": null,
+    "separate_leaf": null,
+    "evidence_frames": [],
+    "notes": ""
+   }
+  },
+  "scene_015_D7N2EKCX4Sj_O628": {
+   "trajectory": {
+    "selected": false,
+    "valid": null,
+    "notes": ""
+   },
+   "glass": {
+    "selected": false,
+    "pane_present": null,
+    "phantom_geometry": null,
+    "separate_leaf": null,
+    "evidence_frames": [],
+    "notes": ""
+   }
+  },
+  "scene_033_cV4RVeZvu5T_O2": {
+   "trajectory": {
+    "selected": false,
+    "valid": null,
+    "notes": ""
+   },
+   "glass": {
+    "selected": false,
+    "pane_present": null,
+    "phantom_geometry": null,
+    "separate_leaf": null,
+    "evidence_frames": [],
+    "notes": ""
+   }
+  },
+  "scene_034_e9zR4mvMWw7_O142": {
+   "trajectory": {
+    "selected": false,
+    "valid": null,
+    "notes": ""
+   },
+   "glass": {
+    "selected": false,
+    "pane_present": null,
+    "phantom_geometry": null,
+    "separate_leaf": null,
+    "evidence_frames": [],
+    "notes": ""
+   }
+  },
+  "scene_009_5ZKStnWn8Zo_O88": {
+   "trajectory": {
+    "selected": false,
+    "valid": null,
+    "notes": ""
+   },
+   "glass": {
+    "selected": false,
+    "pane_present": null,
+    "phantom_geometry": null,
+    "separate_leaf": null,
+    "evidence_frames": [],
+    "notes": ""
+   }
+  },
+  "scene_018_EDJbREhghzL_O5": {
+   "trajectory": {
+    "selected": false,
+    "valid": null,
+    "notes": ""
+   },
+   "glass": {
+    "selected": false,
+    "pane_present": null,
+    "phantom_geometry": null,
+    "separate_leaf": null,
+    "evidence_frames": [],
+    "notes": ""
+   }
+  },
+  "scene_056_wc2JMjhGNzB_O53": {
+   "trajectory": {
+    "selected": false,
+    "valid": null,
+    "notes": ""
+   },
+   "glass": {
+    "selected": false,
+    "pane_present": null,
+    "phantom_geometry": null,
+    "separate_leaf": null,
+    "evidence_frames": [],
+    "notes": ""
+   }
+  },
+  "scene_024_Uxmj2M2itWa_O12": {
+   "trajectory": {
+    "selected": false,
+    "valid": null,
+    "notes": ""
+   },
+   "glass": {
+    "selected": false,
+    "pane_present": null,
+    "phantom_geometry": null,
+    "separate_leaf": null,
+    "evidence_frames": [],
+    "notes": ""
+   }
+  },
+  "scene_031_ac26ZMwG7aT_O449": {
+   "trajectory": {
+    "selected": false,
+    "valid": null,
+    "notes": ""
+   },
+   "glass": {
+    "selected": false,
+    "pane_present": null,
+    "phantom_geometry": null,
+    "separate_leaf": null,
+    "evidence_frames": [],
+    "notes": ""
+   }
+  },
+  "scene_041_qoiz87JEwZ2_O68": {
+   "trajectory": {
+    "selected": false,
+    "valid": null,
+    "notes": ""
+   },
+   "glass": {
+    "selected": false,
+    "pane_present": null,
+    "phantom_geometry": null,
+    "separate_leaf": null,
+    "evidence_frames": [],
+    "notes": ""
+   }
+  },
+  "scene_040_q9vSo1VnCiC_O234": {
+   "trajectory": {
+    "selected": false,
+    "valid": null,
+    "notes": ""
+   },
+   "glass": {
+    "selected": false,
+    "pane_present": null,
+    "phantom_geometry": null,
+    "separate_leaf": null,
+    "evidence_frames": [],
+    "notes": ""
+   }
+  },
+  "scene_043_rPc6DW4iMge_O220": {
+   "trajectory": {
+    "selected": false,
+    "valid": null,
+    "notes": ""
+   },
+   "glass": {
+    "selected": false,
+    "pane_present": null,
+    "phantom_geometry": null,
+    "separate_leaf": null,
+    "evidence_frames": [],
+    "notes": ""
+   }
+  }
+ }
+}
